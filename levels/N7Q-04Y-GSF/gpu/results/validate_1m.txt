@@ -1,0 +1,19 @@
+# 2026-11-11  bit-exactness check, 1,000,000 schedules, seed 7 (PC: RTX 3080 Ti, CUDA 13.3.1, nvcc --fmad=false)
+# line 1/5: wall seconds of ref_final.exe (clang, PC, cores busy) and of validate.exe (GPU + host re-run of all schedules)
+# last block: ref_final on the Mac (cc -O2 -ffp-contract=off)
+278.3642719
+1000000 schedules from index 0, seed 7; FNV-1a of all records 221abce68d922919
+  kills (strict): 0:458798 1:368154 2:136506 3:30983 4:4947 5:553 6:53 7:5 8:1
+  kills (extended): 0:342598 1:382189 2:196280 3:62704 4:13704 5:2207 6:284 7:32 8:2
+326.9161662
+1000000 schedules from index 0, seed 7; FNV-1a of all GPU records 221abce68d922919
+  by kind: duck half 250000, duck random share 250000, swim-timed 250000, arbitrary 250000; 101.5 bounce draws per schedule
+  kills (strict): 0:458798 1:368154 2:136506 3:30983 4:4947 5:553 6:53 7:5 8:1
+  kills (extended): 0:342598 1:382189 2:196280 3:62704 4:13704 5:2207 6:284 7:32 8:2
+  records differing from the locksim.c reference: 0 (of them with a different kill count: 0)
+  records differing from the host run of the same port: 0
+RESULT: IDENTICAL
+1000000 schedules from index 0, seed 7; FNV-1a of all records 221abce68d922919
+  kills (strict): 0:458798 1:368154 2:136506 3:30983 4:4947 5:553 6:53 7:5 8:1
+  kills (extended): 0:342598 1:382189 2:196280 3:62704 4:13704 5:2207 6:284 7:32 8:2
+

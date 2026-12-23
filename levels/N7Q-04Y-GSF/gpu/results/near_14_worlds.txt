@@ -1,0 +1,352 @@
+===== world 1: 2 inputs; sources [('islands_120_256_from0.txt', '19')]
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6503 6623 6863 7163 7523 7583 7643 7703 7823 7883 8063 8183 8363 8483 8543 8603 8723 8903 9023 9203 9263 9383 9443 9503 9683 9743 9863 10043
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6503 6623 6863 7163 7523 7583 7643 7703 7823 7883 8063 8183 8363 8483 8543 8603 8723 8903 9023 9203 9263 9383 9443 9503 9683 9743 9863 10043 10103
+kills at update 10105: extended rule 14, strict rule 11
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9863  m2  k=0  index 8087  cell (58,4)  HIT
+  2    9883  m12 k=0  index 8098  cell (58,4)  HIT
+  3    9888  m10 k=0  index 8103  cell (59,8)  HIT
+  4    9894  m0  k=0  index 8108  cell (58,7)  miss
+  5    9906  m8  k=0  index 8117  cell (58,4)  HIT
+  6    9910  m6  k=0  index 8123  cell (59,4)  HIT (extended rule only)
+  7    9917  m9  k=0  index 8128  cell (59,10)  HIT
+  8    9928  m1  k=0  index 8139  cell (59,10)  HIT
+  9    9938  m4  k=0  index 8144  cell (59,11)  miss
+  10   9945  m13 k=0  index 8153  cell (58,4)  HIT
+  11   9949  m3  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  12   9953  m11 k=0  index 8162  cell (58,4)  HIT
+  13   9954  m14 k=0  index 8166  cell (58,4)  HIT
+  14   9982  m7  k=0  index 8192  cell (59,4)  HIT (extended rule only)
+  15   9994  m15 k=0  index 8205  cell (58,4)  HIT
+  16  10002  m5  k=0  index 8219  cell (58,4)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8087
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9725); ever below SMIN: m0 m2 m4 m12
+Magikoopas that do not die:
+  m0  phase teleport, cell (58,7), visible since 9973: hidden at the event; its final pick: update 9894, k=0, cell (58,7), miss; off the k = 0 track or its timing (below SMIN); its pick came too late (after update 10021)
+  m4  phase post-shot, cell (59,11), visible since 10031: visible but not in a kill position; its final pick: update 9938, k=0, cell (59,11), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000: 13 kills; survivors: m0 m2 m4
+  1000:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0100: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1100:  5 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m12 m13 m15
+  0010: 14 kills (this input); survivors: m0 m4
+  1010:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0110: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1110:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m11 m12 m13 m15
+  0001: 13 kills; survivors: m0 m2 m4
+  1001:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0101: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1101:  5 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m12 m13 m15
+  0011: 14 kills; survivors: m0 m4
+  1011:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0111: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1111:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m11 m12 m13 m15
+
+===== world 2: 2 inputs; sources [('islands_120_256_from0.txt', '90')]
+DRAWS 683 1103 1223 1283 1403 1703 1763 1883 1943 2123 2243 2303 2423 2543 2603 2663 2723 2783 2843 2963 3143 3263 3323 3383 3443 3743 3803 3923 4043 4163 4463 4523 4643 4763 4883 4943 5123 5183 5363 5423 5483 5543 5603 5663 6083 6383 6563 6803 6983 7103 7223 7283 7343 7403 7643 7763 7883 7943 8003 8183 8243 8303 8363 8603 8783 8843 8903 8963 9023 9083 9143 9323 9383 9443 9563 9683 9743 9863 9923 9983
+DRAWS 683 1103 1223 1283 1403 1703 1763 1883 1943 2123 2243 2303 2423 2543 2603 2663 2723 2783 2843 2963 3143 3263 3323 3383 3443 3743 3803 3923 4043 4163 4463 4523 4643 4763 4883 4943 5123 5183 5363 5423 5483 5543 5603 5663 6083 6383 6563 6803 6983 7103 7223 7283 7343 7403 7643 7763 7883 7943 8003 8183 8243 8303 8363 8603 8783 8843 8903 8963 9023 9083 9143 9323 9383 9443 9563 9683 9743 9863 9923 9983 10103
+kills at update 10105: extended rule 14, strict rule 12
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9851  m13 k=0  index 8070  cell (59,2)  miss
+  2    9891  m3  k=0  index 8098  cell (58,4)  HIT
+  3    9894  m11 k=0  index 8103  cell (59,8)  HIT
+  4    9903  m0  k=0  index 8109  cell (59,10)  HIT
+  5    9909  m4  k=0  index 8116  cell (58,2)  miss
+  6    9918  m14 k=0  index 8122  cell (59,10)  HIT
+  7    9923  m15 k=0  index 8128  cell (59,10)  HIT
+  8    9927  m7  k=0  index 8139  cell (59,10)  HIT
+  9    9936  m10 k=0  index 8148  cell (58,8)  HIT (extended rule only)
+  10   9944  m9  k=0  index 8153  cell (58,4)  HIT
+  11   9950  m12 k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  12   9951  m2  k=0  index 8162  cell (58,4)  HIT
+  13   9956  m6  k=0  index 8167  cell (59,8)  HIT
+  14   9960  m8  k=0  index 8174  cell (59,10)  HIT
+  15   9998  m5  k=0  index 8210  cell (59,8)  HIT
+  16  10007  m1  k=0  index 8219  cell (58,4)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8070
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9603); ever below SMIN: m1 m4 m11 m13
+Magikoopas that do not die:
+  m4  phase post-shot, cell (58,2), visible since 9991: visible but not in a kill position; its final pick: update 9909, k=0, cell (58,2), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+  m13 phase pre-pick, cell (59,2), visible since 9934: visible but not in a kill position; its final pick: update 9851, k=0, cell (59,2), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000:  6 kills; survivors: m0 m2 m3 m4 m5 m9 m10 m12 m13 m15
+  1000: 12 kills; survivors: m1 m4 m5 m13
+  0100:  7 kills; survivors: m2 m3 m4 m5 m9 m10 m12 m13 m15
+  1100: 14 kills (this input); survivors: m4 m13
+  0010:  8 kills; survivors: m2 m4 m5 m9 m10 m12 m13 m15
+  1010: 11 kills; survivors: m1 m3 m4 m5 m13
+  0110:  8 kills; survivors: m2 m4 m5 m9 m10 m12 m13 m15
+  1110: 13 kills; survivors: m3 m4 m13
+  0001:  6 kills; survivors: m0 m2 m3 m4 m5 m9 m10 m12 m13 m15
+  1001: 12 kills; survivors: m1 m4 m5 m13
+  0101:  7 kills; survivors: m2 m3 m4 m5 m9 m10 m12 m13 m15
+  1101: 14 kills; survivors: m4 m13
+  0011:  8 kills; survivors: m2 m4 m5 m9 m10 m12 m13 m15
+  1011: 11 kills; survivors: m1 m3 m4 m5 m13
+  0111:  8 kills; survivors: m2 m4 m5 m9 m10 m12 m13 m15
+  1111: 13 kills; survivors: m3 m4 m13
+
+===== world 3: 2 inputs; sources [('islands_120_256_from0.txt', '137')]
+DRAWS 563 683 1103 1163 1223 1403 1463 1583 1823 2243 2303 2363 2483 2543 2663 2723 2783 2843 3143 3203 3323 3503 3743 3803 4043 4163 4223 4283 4343 4403 4703 4823 5063 5243 5303 5363 5483 5543 5903 6023 6083 6143 6323 6443 6683 6743 6863 7103 7163 7223 7283 7343 7403 7463 7523 7583 7643 7703 7823 8303 8363 8543 8603 8663 8783 8843 8963 9023 9143 9203 9323 9383 9503 9803 10043
+DRAWS 563 683 1103 1163 1223 1403 1463 1583 1823 2243 2303 2363 2483 2543 2663 2723 2783 2843 3143 3203 3323 3503 3743 3803 4043 4163 4223 4283 4343 4403 4703 4823 5063 5243 5303 5363 5483 5543 5903 6023 6083 6143 6323 6443 6683 6743 6863 7103 7163 7223 7283 7343 7403 7463 7523 7583 7643 7703 7823 8303 8363 8543 8603 8663 8783 8843 8963 9023 9143 9203 9323 9383 9503 9803 10043 10103
+kills at update 10105: extended rule 14, strict rule 10
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9858  m12 k=0  index 8076  cell (59,4)  HIT (extended rule only)
+  2    9867  m1  k=0  index 8087  cell (58,4)  HIT
+  3    9900  m9  k=0  index 8103  cell (59,8)  HIT
+  4    9902  m2  k=0  index 8109  cell (59,10)  HIT
+  5    9903  m3  k=0  index 8113  cell (58,2)  miss
+  6    9907  m10 k=0  index 8117  cell (58,4)  HIT
+  7    9909  m13 k=0  index 8123  cell (59,4)  HIT (extended rule only)
+  8    9911  m15 k=0  index 8128  cell (59,10)  HIT
+  9    9924  m4  k=0  index 8138  cell (59,8)  HIT
+  10   9949  m8  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  11   9949  m0  k=0  index 8162  cell (58,4)  HIT
+  12   9954  m14 k=0  index 8166  cell (58,4)  HIT
+  13   9960  m5  k=0  index 8173  cell (59,10)  HIT
+  14   9989  m6  k=0  index 8204  cell (59,8)  HIT
+  15   9998  m11 k=0  index 8214  cell (59,4)  HIT (extended rule only)
+  16  10014  m7  k=0  index 8225  cell (58,9)  miss
+  14 of 16 final picks hit; first final pick starts at stream index 8076
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9734); ever below SMIN: m1 m3 m7 m12
+Magikoopas that do not die:
+  m3  phase post-shot, cell (58,2), visible since 9992: visible but not in a kill position; its final pick: update 9903, k=0, cell (58,2), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+  m7  phase attack-wait, cell (58,9), visible since 9868: hidden at the event; its final pick: update 10014, k=0, cell (58,9), miss; off the k = 0 track or its timing (below SMIN); it landed too late to be visible
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000: 14 kills; survivors: m3 m7
+  1000:  9 kills; survivors: m0 m1 m3 m7 m8 m11 m12
+  0100: 13 kills; survivors: m3 m7 m11
+  1100:  9 kills; survivors: m0 m3 m6 m7 m8 m11 m12
+  0010: 14 kills (this input); survivors: m3 m7
+  1010: 11 kills; survivors: m0 m3 m7 m8 m11
+  0110: 13 kills; survivors: m3 m7 m11
+  1110:  9 kills; survivors: m0 m1 m3 m6 m7 m8 m11
+  0001: 14 kills; survivors: m3 m7
+  1001:  9 kills; survivors: m0 m1 m3 m7 m8 m11 m12
+  0101: 13 kills; survivors: m3 m7 m11
+  1101:  9 kills; survivors: m0 m3 m6 m7 m8 m11 m12
+  0011: 14 kills; survivors: m3 m7
+  1011: 11 kills; survivors: m0 m3 m7 m8 m11
+  0111: 13 kills; survivors: m3 m7 m11
+  1111:  9 kills; survivors: m0 m1 m3 m6 m7 m8 m11
+
+===== world 4: 2 inputs; sources [('islands_120_256_from0.txt', '186')]
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6443 6503 6563 6683 6863 6923 7103 7343 7403 7583 7643 7823 7943 8063 8183 8303 8423 8663 8723 8783 8843 8903 8963 9023 9083 9203 9443 9503 9563 9623 9923 9983 10043
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6443 6503 6563 6683 6863 6923 7103 7343 7403 7583 7643 7823 7943 8063 8183 8303 8423 8663 8723 8783 8843 8903 8963 9023 9083 9203 9443 9503 9563 9623 9923 9983 10043 10103
+kills at update 10105: extended rule 14, strict rule 10
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9883  m2  k=0  index 8103  cell (59,8)  HIT
+  2    9888  m14 k=0  index 8109  cell (59,10)  HIT
+  3    9902  m15 k=0  index 8117  cell (58,4)  HIT
+  4    9905  m9  k=0  index 8124  cell (59,10)  HIT
+  5    9905  m5  k=0  index 8128  cell (59,10)  HIT
+  6    9916  m6  k=0  index 8139  cell (59,10)  HIT
+  7    9932  m13 k=0  index 8148  cell (58,8)  HIT (extended rule only)
+  8    9939  m7  k=0  index 8153  cell (58,4)  HIT
+  9    9942  m1  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  10   9944  m0  k=0  index 8162  cell (58,4)  HIT
+  11   9946  m3  k=0  index 8166  cell (58,4)  HIT
+  12   9954  m12 k=0  index 8172  cell (59,1)  miss
+  13   9954  m11 k=0  index 8176  cell (59,4)  HIT (extended rule only)
+  14   9961  m10 k=2  index 8186  cell (61,5)  miss
+  15   9964  m4  k=0  index 8192  cell (59,4)  HIT (extended rule only)
+  16   9975  m8  k=0  index 8204  cell (59,8)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8103
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9730); ever below SMIN: m2 m10 m12
+Magikoopas that do not die:
+  m10 phase shot, cell (61,5), visible since 10047: visible but not in a kill position; its final pick: update 9961, k=2, cell (61,5), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+  m12 phase post-shot, cell (59,1), visible since 10033: visible but not in a kill position; its final pick: update 9954, k=0, cell (59,1), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1000: 13 kills; survivors: m10 m12 m14
+  0100:  5 kills; survivors: m0 m1 m2 m3 m4 m7 m8 m10 m11 m12 m13
+  1100: 13 kills; survivors: m10 m12 m14
+  0010:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1010: 13 kills; survivors: m10 m12 m14
+  0110:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1110: 14 kills (this input); survivors: m10 m12
+  0001:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1001: 13 kills; survivors: m10 m12 m14
+  0101:  5 kills; survivors: m0 m1 m2 m3 m4 m7 m8 m10 m11 m12 m13
+  1101: 13 kills; survivors: m10 m12 m14
+  0011:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1011: 13 kills; survivors: m10 m12 m14
+  0111:  6 kills; survivors: m0 m1 m3 m4 m7 m8 m10 m11 m12 m13
+  1111: 14 kills; survivors: m10 m12
+
+===== world 5: 2 inputs; sources [('islands_120_256_from0.txt', '232')]
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3383 3443 3503 3563 3683 3743 3803 3923 3983 4103 4283 4343 4583 4943 5723 5783 6023 6143 6203 6263 6323 6503 6563 6743 6863 6983 7103 7163 7223 7283 7463 7523 7703 7763 7823 7883 8003 8183 8243 8303 8423 8543 8603 8663 8783 8903 8963 9023 9203 9263 9323 9563 9683 9743 9803 9863 9923 10043
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3383 3443 3503 3563 3683 3743 3803 3923 3983 4103 4283 4343 4583 4943 5723 5783 6023 6143 6203 6263 6323 6503 6563 6743 6863 6983 7103 7163 7223 7283 7463 7523 7703 7763 7823 7883 8003 8183 8243 8303 8423 8543 8603 8663 8783 8903 8963 9023 9203 9263 9323 9563 9683 9743 9803 9863 9923 10043 10103
+kills at update 10105: extended rule 14, strict rule 11
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9862  m7  k=0  index 8087  cell (58,4)  HIT
+  2    9878  m0  k=0  index 8098  cell (58,4)  HIT
+  3    9898  m9  k=0  index 8109  cell (59,10)  HIT
+  4    9910  m15 k=0  index 8117  cell (58,4)  HIT
+  5    9921  m13 k=0  index 8123  cell (59,4)  HIT (extended rule only)
+  6    9924  m12 k=0  index 8128  cell (59,10)  HIT
+  7    9933  m8  k=0  index 8138  cell (59,8)  HIT
+  8    9941  m3  k=0  index 8148  cell (58,8)  HIT (extended rule only)
+  9    9943  m1  k=0  index 8153  cell (58,4)  HIT
+  10   9945  m6  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  11   9947  m5  k=0  index 8162  cell (58,4)  HIT
+  12   9955  m11 k=0  index 8168  cell (58,4)  HIT
+  13   9955  m4  k=0  index 8173  cell (59,10)  HIT
+  14   9976  m2  k=0  index 8190  cell (58,4)  HIT
+  15   9996  m10 k=0  index 8205  cell (58,4)  HIT
+  16  10011  m14 k=0  index 8219  cell (58,4)  HIT
+  16 of 16 final picks hit; first final pick starts at stream index 8087
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9503); ever below SMIN: m0 m7 m9
+Magikoopas that do not die:
+  m0  phase hide, cell (58,4), visible since 9968: hidden at the event; its final pick: update 9878, k=0, cell (58,4), hit; off the k = 0 track or its timing (below SMIN); its pick came too late (after update 10021)
+  m7  phase hide, cell (58,4), visible since 9945: hidden at the event; its final pick: update 9862, k=0, cell (58,4), hit; off the k = 0 track or its timing (below SMIN); its pick came too late (after update 10021)
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1000: 13 kills; survivors: m0 m7 m9
+  0100:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1100: 12 kills; survivors: m0 m9 m10 m14
+  0010:  4 kills; survivors: m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m12 m14
+  1010: 14 kills (this input); survivors: m0 m7
+  0110:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1110: 13 kills; survivors: m7 m10 m14
+  0001:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1001: 13 kills; survivors: m0 m7 m9
+  0101:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1101: 12 kills; survivors: m0 m9 m10 m14
+  0011:  4 kills; survivors: m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m12 m14
+  1011: 14 kills; survivors: m0 m7
+  0111:  6 kills; survivors: m1 m2 m3 m4 m5 m6 m7 m8 m12 m14
+  1111: 13 kills; survivors: m7 m10 m14
+
+===== world S1 (diag_slack3, parts 8..23): 2 inputs
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3323 3383 3563 3923 4163 4223 4463 4643 4823 5003 5123 5183 5243 5363 5423 5723 5783 5843 5903 5963 6023 6203 6263 6563 6743 6803 6923 6983 7043 7163 7403 7583 7643 7703 7883 8063 8363 8423 8483 8723 8783 8843 8903 9203 9263 9323 9443 9683 9923 9983 10043
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3323 3383 3563 3923 4163 4223 4463 4643 4823 5003 5123 5183 5243 5363 5423 5723 5783 5843 5903 5963 6023 6203 6263 6563 6743 6803 6923 6983 7043 7163 7403 7583 7643 7703 7883 8063 8363 8423 8483 8723 8783 8843 8903 9203 9263 9323 9443 9683 9923 9983 10043 10103
+kills at update 10105: extended rule 14, strict rule 10
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9887  m12 k=1  index 8098  cell (59,4)  HIT (extended rule only)
+  2    9890  m11 k=0  index 8103  cell (59,8)  HIT
+  3    9904  m9  k=0  index 8112  cell (58,7)  miss
+  4    9908  m13 k=0  index 8117  cell (58,4)  HIT
+  5    9920  m8  k=0  index 8124  cell (59,10)  HIT
+  6    9920  m6  k=0  index 8128  cell (59,10)  HIT
+  7    9922  m1  k=0  index 8132  cell (58,7)  miss
+  8    9924  m4  k=0  index 8139  cell (59,10)  HIT
+  9    9932  m7  k=0  index 8148  cell (58,8)  HIT (extended rule only)
+  10   9938  m15 k=1  index 8154  cell (59,10)  HIT
+  11   9938  m0  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  12   9939  m3  k=0  index 8162  cell (58,4)  HIT
+  13   9947  m2  k=0  index 8167  cell (59,8)  HIT
+  14   9958  m14 k=0  index 8176  cell (59,4)  HIT (extended rule only)
+  15   9973  m5  k=0  index 8189  cell (58,4)  HIT
+  16  10001  m10 k=0  index 8219  cell (58,4)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8098
+most Magikoopas below SMIN at one time from update 9503 on: 4 (first at update 9669); ever below SMIN: m1 m9 m11 m12 m13 m15
+Magikoopas that do not die:
+  m1  phase post-shot, cell (58,7), visible since 10006: visible but not in a kill position; its final pick: update 9922, k=0, cell (58,7), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+  m9  phase pre-pick, cell (58,7), visible since 9988: visible but not in a kill position; its final pick: update 9904, k=0, cell (58,7), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000:  7 kills; survivors: m0 m1 m3 m5 m7 m9 m11 m14 m15
+  1000: 13 kills; survivors: m1 m9 m10
+  0100:  5 kills; survivors: m0 m1 m3 m5 m7 m9 m10 m11 m12 m14 m15
+  1100: 13 kills; survivors: m1 m9 m12
+  0010:  6 kills; survivors: m0 m1 m3 m5 m7 m9 m11 m12 m14 m15
+  1010: 12 kills; survivors: m1 m9 m10 m12
+  0110:  7 kills; survivors: m0 m1 m3 m5 m7 m9 m10 m14 m15
+  1110: 14 kills (this input); survivors: m1 m9
+  0001:  7 kills; survivors: m0 m1 m3 m5 m7 m9 m11 m14 m15
+  1001: 13 kills; survivors: m1 m9 m10
+  0101:  5 kills; survivors: m0 m1 m3 m5 m7 m9 m10 m11 m12 m14 m15
+  1101: 13 kills; survivors: m1 m9 m12
+  0011:  6 kills; survivors: m0 m1 m3 m5 m7 m9 m11 m12 m14 m15
+  1011: 12 kills; survivors: m1 m9 m10 m12
+  0111:  7 kills; survivors: m0 m1 m3 m5 m7 m9 m10 m14 m15
+  1111: 14 kills; survivors: m1 m9
+
+===== world S2 (diag_slack3, parts 8..23): 2 inputs
+DRAWS 563 683 1103 1163 1223 1403 1463 1583 1823 2063 2183 2303 2363 2483 2603 2903 3083 3263 3383 3563 3683 3743 3803 3923 3983 4043 4103 4163 4343 4403 4523 4583 4703 4763 4823 5003 5063 5123 5183 5303 5423 5543 5663 5903 5963 6203 6263 6323 6443 6503 6563 6683 6743 6983 7043 7103 7163 7463 7583 7703 7823 7943 8003 8123 8183 8303 8363 8483 8543 8723 8843 8903 9023 9203 9263 9323 9383 9443 9503 9563 9623 9683 9803
+DRAWS 563 683 1103 1163 1223 1403 1463 1583 1823 2063 2183 2303 2363 2483 2603 2903 3083 3263 3383 3563 3683 3743 3803 3923 3983 4043 4103 4163 4343 4403 4523 4583 4703 4763 4823 5003 5063 5123 5183 5303 5423 5543 5663 5903 5963 6203 6263 6323 6443 6503 6563 6683 6743 6983 7043 7103 7163 7463 7583 7703 7823 7943 8003 8123 8183 8303 8363 8483 8543 8723 8843 8903 9023 9203 9263 9323 9383 9443 9503 9563 9623 9683 9803 10103
+kills at update 10105: extended rule 14, strict rule 11
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9878  m15 k=0  index 8094  cell (58,4)  HIT
+  2    9893  m6  k=0  index 8103  cell (59,8)  HIT
+  3    9894  m1  k=2  index 8107  cell (57,5)  miss
+  4    9907  m12 k=0  index 8117  cell (58,4)  HIT
+  5    9909  m2  k=0  index 8122  cell (59,10)  HIT
+  6    9916  m8  k=0  index 8128  cell (59,10)  HIT
+  7    9926  m5  k=0  index 8138  cell (59,8)  HIT
+  8    9930  m4  k=6  index 8142  cell (65,5)  miss
+  9    9943  m13 k=0  index 8148  cell (58,8)  HIT (extended rule only)
+  10   9945  m9  k=0  index 8153  cell (58,4)  HIT
+  11   9951  m10 k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  12   9952  m3  k=0  index 8162  cell (58,4)  HIT
+  13   9956  m7  k=0  index 8168  cell (58,4)  HIT
+  14   9973  m0  k=0  index 8189  cell (58,4)  HIT
+  15   9984  m11 k=0  index 8199  cell (59,4)  HIT (extended rule only)
+  16  10005  m14 k=0  index 8219  cell (58,4)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8094
+most Magikoopas below SMIN at one time from update 9503 on: 3 (first at update 9503); ever below SMIN: m1 m2 m4 m15
+Magikoopas that do not die:
+  m1  phase pre-pick, cell (57,5), visible since 9973: visible but not in a kill position; its final pick: update 9894, k=2, cell (57,5), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+  m4  phase post-shot, cell (65,5), visible since 10024: visible but not in a kill position; its final pick: update 9930, k=6, cell (65,5), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000: 14 kills (this input); survivors: m1 m4
+  1000:  8 kills; survivors: m1 m3 m4 m7 m9 m10 m11 m13
+  0100: 11 kills; survivors: m1 m4 m11 m14 m15
+  1100:  6 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m13 m14 m15
+  0010: 13 kills; survivors: m1 m4 m15
+  1010:  6 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m11 m13 m15
+  0110: 10 kills; survivors: m1 m4 m6 m11 m14 m15
+  1110:  7 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m13 m14
+  0001: 14 kills; survivors: m1 m4
+  1001:  8 kills; survivors: m1 m3 m4 m7 m9 m10 m11 m13
+  0101: 11 kills; survivors: m1 m4 m11 m14 m15
+  1101:  6 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m13 m14 m15
+  0011: 13 kills; survivors: m1 m4 m15
+  1011:  6 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m11 m13 m15
+  0111: 10 kills; survivors: m1 m4 m6 m11 m14 m15
+  1111:  7 kills; survivors: m1 m3 m4 m6 m7 m9 m10 m13 m14
+
+===== world S3 (diag_slack3, parts 8..23): 2 inputs
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6503 6623 6863 7163 7523 7583 7643 7703 7823 7883 8063 8183 8363 8483 8543 8603 8723 8903 9023 9203 9263 9383 9443 9503 9683 9743 9863 10043
+DRAWS 563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3203 3263 3323 3383 3443 3503 3563 3683 4223 4403 4523 4583 4643 4703 4763 4943 5123 5183 5303 5363 5423 5663 5843 5903 6083 6203 6263 6503 6623 6863 7163 7523 7583 7643 7703 7823 7883 8063 8183 8363 8483 8543 8603 8723 8903 9023 9203 9263 9383 9443 9503 9683 9743 9863 10043 10103
+kills at update 10105: extended rule 14, strict rule 11
+final picks in time order (order, update, Magikoopa, counter k, stream index, target cell, result):
+  1    9863  m2  k=0  index 8087  cell (58,4)  HIT
+  2    9883  m12 k=0  index 8098  cell (58,4)  HIT
+  3    9888  m10 k=0  index 8103  cell (59,8)  HIT
+  4    9894  m0  k=0  index 8108  cell (58,7)  miss
+  5    9906  m8  k=0  index 8117  cell (58,4)  HIT
+  6    9910  m6  k=0  index 8123  cell (59,4)  HIT (extended rule only)
+  7    9917  m9  k=0  index 8128  cell (59,10)  HIT
+  8    9928  m1  k=0  index 8139  cell (59,10)  HIT
+  9    9938  m4  k=0  index 8144  cell (59,11)  miss
+  10   9945  m13 k=0  index 8153  cell (58,4)  HIT
+  11   9949  m3  k=0  index 8158  cell (59,4)  HIT (extended rule only)
+  12   9953  m11 k=0  index 8162  cell (58,4)  HIT
+  13   9954  m14 k=0  index 8166  cell (58,4)  HIT
+  14   9982  m7  k=0  index 8192  cell (59,4)  HIT (extended rule only)
+  15   9994  m15 k=0  index 8205  cell (58,4)  HIT
+  16  10002  m5  k=0  index 8219  cell (58,4)  HIT
+  14 of 16 final picks hit; first final pick starts at stream index 8087
+most Magikoopas below SMIN at one time from update 9503 on: 2 (first at update 9725); ever below SMIN: m0 m2 m4 m12
+Magikoopas that do not die:
+  m0  phase teleport, cell (58,7), visible since 9973: hidden at the event; its final pick: update 9894, k=0, cell (58,7), miss; off the k = 0 track or its timing (below SMIN); its pick came too late (after update 10021)
+  m4  phase post-shot, cell (59,11), visible since 10031: visible but not in a kill position; its final pick: update 9938, k=0, cell (59,11), miss; off the k = 0 track or its timing (below SMIN); it landed outside a kill position after a re-pick or early pick
+neighbours (bounces 156..159 set to every pattern, 1 = draw), kills under the extended rule and who survives:
+  0000: 13 kills; survivors: m0 m2 m4
+  1000:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0100: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1100:  5 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m12 m13 m15
+  0010: 14 kills (this input); survivors: m0 m4
+  1010:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0110: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1110:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m11 m12 m13 m15
+  0001: 13 kills; survivors: m0 m2 m4
+  1001:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0101: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1101:  5 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m12 m13 m15
+  0011: 14 kills; survivors: m0 m4
+  1011:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m10 m11 m13 m15
+  0111: 10 kills; survivors: m0 m2 m4 m5 m12 m15
+  1111:  6 kills; survivors: m0 m2 m3 m4 m5 m7 m11 m12 m13 m15
+

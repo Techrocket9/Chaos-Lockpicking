@@ -1,0 +1,1236 @@
+# main offset	subsystem	entries	profiles	status	note
+0x225ed0	other	6	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x225ee0	other	6	48,49,136	unread	
+0x22cb60	other	6	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x252ae0	engine: lists, heaps, math	12782	48,49,70	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x252b00	engine: lists, heaps, math	46137	48,49,70,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x252b80	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x252ce0	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x252d00	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x255740	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x255880	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x255a70	engine: lists, heaps, math	35	48,49,70,136	unread	
+0x262790	engine: lists, heaps, math	6037	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2629f0	engine: lists, heaps, math	6279	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x262a60	engine: lists, heaps, math	507	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x262ad0	engine: lists, heaps, math	702	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x262b40	engine: lists, heaps, math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x262bb0	engine: lists, heaps, math	7053	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x262e00	engine: lists, heaps, math	743852	28,36,48,49,70,75,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x262e20	engine: lists, heaps, math	707928	28,36,48,49,70,75,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x262ea0	engine: lists, heaps, math	2	136	unread	
+0x262f90	engine: lists, heaps, math	702	48,49,136	unread	
+0x263270	engine: lists, heaps, math	351	48,49,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x263290	engine: lists, heaps, math	2158	48,49,136	unread	
+0x2641b0	engine: lists, heaps, math	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x278470	engine: lists, heaps, math	8133	48,49,136	unread	
+0x2784d0	engine: lists, heaps, math	722	48,49,136	unread	
+0x278df0	engine: lists, heaps, math	9696	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2790c0	engine: lists, heaps, math	2593	48,49,136	unread	
+0x279280	engine: lists, heaps, math	2587	48,49,136	unread	
+0x2793a0	engine: lists, heaps, math	6	48,49,136	unread	
+0x279710	engine: lists, heaps, math	2587	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x279820	engine: lists, heaps, math	6	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27a580	engine: lists, heaps, math	208	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27a630	engine: lists, heaps, math	5	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27b4f0	engine: lists, heaps, math	361	48,49,136	unread	
+0x27b740	engine: lists, heaps, math	8138	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27b970	engine: lists, heaps, math	18342	48,49,136	unread	
+0x27c420	engine: lists, heaps, math	361	48,49,136	unread	
+0x27c910	engine: lists, heaps, math	8855	48,49,136	unread	
+0x27ca10	engine: lists, heaps, math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27cae0	engine: lists, heaps, math	361	48,49,136	unread	
+0x27d870	engine: lists, heaps, math	8133	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27dc40	engine: lists, heaps, math	7817	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x27dc90	engine: lists, heaps, math	2146	48,49,136	unread	
+0x27e350	engine: lists, heaps, math	645	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x27e490	engine: lists, heaps, math	1037	28,36,48,49,136	unread	
+0x27e5b0	engine: lists, heaps, math	645	28,36,48,49,136	unread	
+0x27e6a0	engine: lists, heaps, math	361	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x27eed0	engine: lists, heaps, math	32169	28,48,49,75,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x27f180	engine: lists, heaps, math	31759	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x282c80	engine: lists, heaps, math	5539	28,48,49,75,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x282fe0	engine: lists, heaps, math	257341	28,36,48,49,70,75,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x283020	engine: lists, heaps, math	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x283100	engine: lists, heaps, math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x286d60	engine: lists, heaps, math	355	28,36,48,49,136	unread	
+0x292310	engine: lists, heaps, math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x292350	engine: lists, heaps, math	361	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x292410	engine: lists, heaps, math	34557	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x292430	engine: lists, heaps, math	34557	28,36,48,49,136	unread	
+0x292680	engine: lists, heaps, math	3844	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x292690	engine: lists, heaps, math	3844	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x29a150	engine: lists, heaps, math	12	75,136	ported	sead::Random::getU32 on the gameplay generator (xorshift128; item.h item_rng_next, chamber.h CH_RNG0): the coin's landing draw and 4 per coin made
+0x29a290	engine: lists, heaps, math	5548	48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29a2a0	engine: lists, heaps, math	5548	48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29a490	engine: lists, heaps, math	13156	48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29a4a0	engine: lists, heaps, math	13156	48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29b2a0	engine: lists, heaps, math	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29b390	engine: lists, heaps, math	3681	28,36,48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29b460	engine: lists, heaps, math	51	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x29dbd0	engine: lists, heaps, math	351	48,49,136	unread	
+0x2af400	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2b0050	other	2	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2b1050	other	12	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2ba2c0	other	6	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2ba730	other	6	48,49,136	unread	
+0x2baad0	other	6	48,49,136	unread	
+0x2bad30	other	6	48,49,136	unread	
+0x2bb8e0	other	6	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2bbef0	other	12	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2bbf20	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2bc060	other	6	48,49,136	unread	
+0x2bc6c0	other	6	48,49,136	unread	
+0x2bcae0	other	6	48,49,136	unread	
+0x2bd080	other	24	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2bd280	other	5	48,49,136	unread	
+0x2bd520	other	5	48,49,136	unread	
+0x2bd700	other	6	48,49,136	unread	
+0x2be540	other	4	48,49,136	unread	
+0x2be550	other	4	48,49,136	unread	
+0x2be560	other	4	48,49,136	unread	
+0x2be570	other	4	48,49,136	unread	
+0x2be700	other	2	136	unread	
+0x2be8b0	other	1	136	unread	
+0x2be8d0	other	39	48,49,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2bf940	other	6	48,49,136	unread	
+0x2c1e00	other	6	48,49,136	unread	
+0x2c8c40	other	6	48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2cf320	other	11	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x2cf640	other	6	48,49,136	unread	
+0x2d1b90	other	2808	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2d1c10	other	1	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2d1ce0	other	2236	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2db7a0	other	5	48,49,136	unread	
+0x2db9a0	other	4	48,49,136	unread	
+0x2db9c0	other	1	136	unread	
+0x2dd320	other	2808	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x2ddca0	other	11	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x2ddcb0	other	11	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x2e3aa0	other	5	48,49,136	unread	
+0x3efc10	other	40320	136	irrelevant	model animation: binds an animation resource to a slot (model +0x40 array)
+0x3f02f0	other	69	28,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x3f1020	other	45479	48,49,70,136	irrelevant	model animation: sets an animation slot's index/flags (model object +0x50 arrays)
+0x3f12b0	other	35	48,49,70,136	unread	
+0x3f19d0	other	35	48,49,70,136	unread	
+0x3f1f70	other	700	28,48,49,70,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x3f21d0	other	45963	48,49,70,136	irrelevant	model animation slot update (with 0x3f22b0, 0x3f1020)
+0x3f22b0	other	45963	48,49,70,136	irrelevant	model animation slot update
+0x411b50	other	69	28,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x411c90	other	700	28,48,49,70,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x47c360	other	6	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d3a00	other	351	48,49,136	unread	
+0x4d4350	other	332	28,36,48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d4360	other	12	28,36,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d4390	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4d4570	other	4	28,36,136	unread	
+0x4d47b0	other	24	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4d4830	other	20	28,36,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d4860	other	4	28,36,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d4890	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4d48c0	other	4	28,36,136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d5a00	other	4	28,36,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d72f0	other	351	48,49,136	unread	
+0x4d7470	other	4	28,36,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d7610	other	4	28,36,136	unread	
+0x4d9130	other	4	28,36,136	unread	
+0x4d97f0	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4d9950	other	4	28,36,136	unread	
+0x4d9c00	other	24	28,36,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4d9c20	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4dacf0	other	24	28,36,136	unread	
+0x4dc4f0	other	4	28,36,136	unread	
+0x4dc500	other	4	28,36,136	unread	
+0x4dcc30	other	351	48,49,136	unread	
+0x4dcd30	other	351	48,49,136	unread	
+0x4dd020	other	4	28,36,136	unread	
+0x4dd390	other	4	28,36,136	ported	pure: no stores and no calls (11 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4ddf40	other	351	48,49,136	unread	
+0x4de0f0	other	4	28,36,136	unread	
+0x4de340	other	4	28,36,136	unread	
+0x4e0be0	other	455	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4e2d70	other	459	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4e2da0	other	10	28,36,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4e2dc0	other	355	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4e2de0	other	326	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4e2e00	other	326	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4ed4b0	other	8	28,36,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4f1220	other	4	28,36,136	unread	
+0x4f1f90	other	4	28,36,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4f20b0	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4f2680	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4ff300	other	326	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x4ffed0	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x4fffb0	other	4	28,36,136	unread	
+0x5016b0	other	2	136	unread	
+0x5233b0	other	4	28,36,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x523690	other	4	28,36,136	unread	
+0x524530	other	10	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x524720	other	10	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x526500	other	4	28,36,136	unread	
+0x526960	other	10	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x527650	other	351	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5297c0	other	326	28,36,48,49,136	unread	
+0x52a430	other	326	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x52f120	other	12	48,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x52f650	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5342a0	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x539950	other	12	48,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x53ad10	other	12	48,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x545950	other	1053	48,49,136	ported	pure: no stores and no calls (11 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x547da0	other	351	48,49,136	unread	
+0x547e50	other	351	48,49,136	unread	
+0x547ee0	other	251	28,36,48,49,136	unread	
+0x547ef0	other	4	28,36,136	unread	
+0x547f00	other	4	28,36,136	unread	
+0x547f20	other	4	28,36,136	unread	
+0x547fb0	other	247	28,36,48,49,136	unread	
+0x547fc0	other	8	28,36,136	unread	
+0x547fe0	other	4	28,36,136	unread	
+0x54d160	other	4	28,36,136	unread	
+0x54d1a0	other	4	28,36,136	unread	
+0x54d200	other	4	28,36,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x54da80	other	8	28,36,136	unread	
+0x54e420	other	351	48,49,136	unread	
+0x54e9d0	other	572	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x555540	other	5	28,36,136	unread	
+0x58caa0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x58cbc0	other	4	48,49,136	unread	
+0x58d030	other	4	48,49,136	unread	
+0x58d550	other	4	48,49,136	unread	
+0x58dab0	other	4	48,49,136	unread	
+0x58e0d0	other	4	48,49,136	unread	
+0x58e270	other	4	48,49,136	unread	
+0x58ea40	other	4	48,49,136	unread	
+0x58fe40	other	4	48,49,136	unread	
+0x590210	other	28	48,49,136	unread	
+0x590440	other	40	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590530	other	322	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x590550	other	16	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5905b0	other	322	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x5905d0	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590620	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5909c0	other	4	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590b90	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590c10	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590c40	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590c70	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590ca0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590d80	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590e00	other	8	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x590f20	other	8	48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x590f40	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591050	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5910e0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591170	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591200	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591290	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591320	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5913b0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591440	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5914d0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591560	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5915f0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591700	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591d80	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591e50	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591f20	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x591ff0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5920c0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x592190	other	120	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5921c0	other	8	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x592280	other	52	48,49,136	unread	
+0x5922d0	other	12	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x592330	other	52	48,49,136	unread	
+0x592900	other	52	48,49,136	unread	
+0x592a60	other	52	48,49,136	unread	
+0x592ba0	other	52	48,49,136	unread	
+0x592e80	other	14	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x592ea0	other	180851	48,49,70,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x592eb0	other	2808	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x593e00	other	351	48,49,136	unread	
+0x593ed0	other	52	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x593f50	other	4	48,49,136	unread	
+0x594040	other	4	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x594740	other	1408	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x594800	other	351	48,49,136	unread	
+0x594850	other	353	48,49,136	unread	
+0x594860	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x594990	other	200	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x594a80	other	351	48,49,136	unread	
+0x594ae0	other	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x594b40	other	351	48,49,136	unread	
+0x595890	other	4	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5958a0	other	4	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5958b0	other	4	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x595a60	other	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x595b50	other	334	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x595bd0	other	10	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x595c50	other	4	28,36,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x595c70	other	328	28,36,48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x595c90	other	4	28,36,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x595cb0	other	4	28,36,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x595cd0	other	322	28,36,48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x595f50	other	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5960f0	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5962d0	other	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5963a0	other	328	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5963d0	other	662	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5968f0	other	351	48,49,136	unread	
+0x5969c0	other	52	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x596a40	other	328	28,36,48,49,136	unread	
+0x596b40	other	326	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x596bb0	other	1730	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x596c00	other	326	28,36,48,49,136	unread	
+0x596c40	other	321	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x596c50	other	326	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x596e00	other	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x597a60	other	322	28,36,48,49,136	unread	
+0x597ef0	other	328	28,36,48,49,136	unread	
+0x598050	other	4	28,36,136	unread	
+0x5987f0	other	16	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x598950	other	4	28,36,136	unread	
+0x598de0	other	5	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x599030	other	351	48,49,136	unread	
+0x599060	other	351	48,49,136	unread	
+0x5990a0	other	351	48,49,136	unread	
+0x599140	other	1426	36,48,49,75,136	unread	
+0x599150	other	22	28,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x599320	other	351	48,49,136	unread	
+0x599380	other	1666	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x599390	other	328	28,36,48,49,136	unread	
+0x59a6a0	other	351	48,49,136	unread	
+0x59a7d0	other	351	48,49,136	unread	
+0x59ab70	other	351	48,49,136	unread	
+0x59b060	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59b110	other	5	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59c420	other	326	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59c460	other	330	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59c470	other	330	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59c480	other	330	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59c490	other	52	48,49,136	unread	
+0x59c4e0	other	247	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59c600	other	52	48,49,136	unread	
+0x59c910	other	52	48,49,136	unread	
+0x59c9d0	other	52	48,49,136	unread	
+0x59cb80	other	670	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59cb90	other	978	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59cba0	other	185141	28,36,48,49,70,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59d170	other	344	28,36,48,49,136	unread	
+0x59d3a0	other	344	28,36,48,49,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59d3c0	other	323	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59d3f0	other	344	28,36,48,49,136	unread	
+0x59d440	other	1	136	unread	
+0x59d600	other	14	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59d6c0	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59d6f0	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59d700	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59df90	other	330	28,36,48,49,136	unread	
+0x59dfd0	other	321	28,36,48,49,136	unread	
+0x59e350	other	330	28,36,48,49,136	unread	
+0x59e640	other	330	28,36,48,49,136	unread	
+0x59e8d0	other	2808	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x59ef40	other	322	28,36,48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59f390	other	322	28,36,48,49,136	unread	
+0x59f4b0	other	332	28,36,48,49,136	unread	
+0x59f5d0	other	332	28,36,48,49,136	unread	
+0x59f8e0	other	426	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59f910	other	22466	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59f940	other	732	28,36,48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x59f970	other	19631	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a01f0	other	8	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a0290	other	2514	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a0410	other	78828	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a04a0	other	348	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a0500	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a0680	other	680	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a06c0	other	346	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a0840	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a11c0	other	56	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a12a0	other	322	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1300	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1360	other	16	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1660	other	448	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1eb0	other	1242	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1f00	other	4420	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a1f60	other	572	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a2270	other	1	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a2400	other	10	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a2780	other	10	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a2ee0	other	702	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a3130	other	702	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a34b0	other	1612	48,49,136	unread	
+0x5a35d0	other	330	28,36,48,49,136	unread	
+0x5a3670	other	321	28,36,48,49,136	unread	
+0x5a36b0	other	702	48,49,136	unread	
+0x5a3720	other	702	48,49,136	unread	
+0x5a37b0	other	1486	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5a37c0	other	702	48,49,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5a37f0	other	702	48,49,136	unread	
+0x5a39e0	other	344	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x5a39f0	other	322	28,36,48,49,136	unread	
+0x5a4cd0	other	104	48,49,136	unread	
+0x5a6b40	other	702	48,49,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5a6ec0	other	702	48,49,136	unread	
+0x5a6f20	other	4	136	unread	
+0x5a7060	other	4	136	unread	
+0x5a7730	other	4	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a7910	other	806	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a80f0	other	702	48,49,136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5a8140	other	702	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x5a84a0	other	702	48,49,136	unread	
+0x5a8e50	other	355	48,49,136	unread	
+0x5a9320	other	702	48,49,136	unread	
+0x5a9bb0	other	104	48,49,136	unread	
+0x5a9d10	other	365420	28,36,48,49,70,75,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5a9d20	other	104	48,49,136	unread	
+0x5a9d40	other	702	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5a9dc0	other	104	48,49,136	unread	
+0x5aa300	other	104	48,49,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5aa420	other	351	48,49,136	ported	pure: no stores and no calls (12 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5aa440	other	1404	48,49,136	unread	
+0x5aa4b0	other	702	48,49,136	unread	
+0x5aa8e0	other	702	48,49,136	unread	
+0x5aa9b0	other	1404	48,49,136	unread	
+0x5aaa10	other	702	48,49,136	unread	
+0x5aabe0	other	702	48,49,136	unread	
+0x5ab030	other	1803	28,36,48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5ab0d0	other	2133	28,36,48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5ab220	other	330	28,36,48,49,136	unread	
+0x5ab490	other	363	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5ab630	other	355	48,49,136	unread	
+0x5ab8c0	other	283356	48,49,70,75,136	irrelevant	sound internals (called by 0x666da0, the sound parameter)
+0x5aba20	other	70486	48,49,70,75,136	irrelevant	sound internals (called by 0x666d40)
+0x5abbd0	other	4	28,36,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5abeb0	other	4	136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x5abee0	other	322	28,36,48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x5abf10	other	8	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5ac070	other	104	48,49,136	ported	pure: no stores and no calls (11 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x5ac090	other	104	48,49,136	unread	
+0x5ac1e0	other	104	48,49,136	unread	
+0x5ac360	other	104	48,49,136	unread	
+0x5aca30	other	1803	28,36,48,49,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5acb30	other	28	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5acd10	other	104	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x5acd90	other	4420	48,49,136	unread	
+0x5aced0	other	702	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x639300	other	484	49,70	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x639650	other	69455	48,49,70,136	irrelevant	model animation player: frame += rate on the model's animation slots (via 0x3f1020); the only game rule reading animation state is Turn's animation-end flag (bob.md, open; taken as true)
+0x6397b0	other	124	28,48,49,136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x63a540	other	26880	136	irrelevant	model animation player (frame advance of the slots)
+0x642e00	other	4	136	ported	pure: no stores and no calls (6 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x642e10	other	4	136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x642e70	other	2	136	unread	
+0x642ea0	other	2	136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x644560	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x644650	other	2	136	unread	
+0x644a20	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x644f50	other	2	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x644f60	other	4	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x645140	other	4	136	ported	pure: no stores and no calls (11 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x645160	other	2	136	unread	
+0x647690	other	2	136	unread	
+0x6477f0	other	2	136	unread	
+0x647b90	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x648840	other	2	136	unread	
+0x649370	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x65ba60	other	5	28,36,136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x65c8e0	other	351	48,49,136	unread	
+0x65cbb0	other	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665370	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665470	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x6654f0	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665580	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665680	other	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665840	other	351	48,49,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x665900	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665990	other	328	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665a20	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x665b50	other	351	48,49,136	unread	
+0x665b90	other	351	48,49,136	unread	
+0x665cb0	other	351	48,49,136	unread	
+0x665f60	other	351	48,49,136	unread	
+0x666090	other	351	48,49,136	unread	
+0x6661c0	other	351	48,49,136	unread	
+0x666710	other	351	48,49,136	unread	
+0x6667a0	other	351	48,49,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x6667f0	other	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x666ac0	other	2	48,49	unread	
+0x666af0	other	1075	36,48,49,75,136	irrelevant	plays a sound by name on the actor's sound handle
+0x666b70	other	353	48,49,136	irrelevant	sound with a parameter (block sounds)
+0x666d40	other	35243	48,49,70,75,136	irrelevant	sound parameter (float) of the actor's sound handle
+0x666da0	other	141678	48,49,70,75,136	irrelevant	sound parameter of the actor's sound handle (xlink; the model's +0x28 -> +0x50)
+0x666e60	other	351	48,49,136	unread	
+0x6670c0	other	351	48,49,136	unread	
+0x6672a0	other	351	48,49,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x667490	other	351	48,49,136	unread	
+0x667790	other	702	48,49,136	irrelevant	sound
+0x668370	other	351	48,49,136	unread	
+0x668b50	other	371	28,48,49,136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x668dc0	other	20	28	unread	
+0x668f00	other	351	48,49,136	unread	
+0x669950	other	1053	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x66adb0	other	3844	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x66adc0	other	3844	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8aaf60	other	6	136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8b19e0	other	26880	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x8b1b10	other	2	48,49	unread	
+0x8b1c10	other	2	48,49	unread	
+0x8b7810	other	702	48,49,136	ported	state machine construction (702)
+0x8b8da0	other	712	48,49,136	ported	state machine construction
+0x8b8dd0	other	712	48,49,136	ported	state machine construction
+0x8b8fa0	other	4628	48,49,136	ported	state machine node registration (construction): the bounce actor's state table (bob.md)
+0x8b92c0	other	712	48,49,136	ported	state machine construction (712 = state machines built when actors are made)
+0x8b9320	other	1655	28,36,48,49,70,75,136	ported	state machine change: old exit, new enter, count 0 (bob_change_state; the bounce actor's states)
+0x8b9460	other	35243	48,49,70,75,136	ported	state machine: change if not already in that state (0x8b9320)
+0x8b9490	other	123193	28,36,48,49,70,75,136	ported	sead state machine execute (pending change, update, count +0x2c): bob_step_pre / every state's dispatch
+0x8d6e30	other	356	48,49,136	ported	actor construction (base fields zeroed/initialised; 356 = the bounce actors made: BobBlocks)
+0x8d7a30	other	356	48,49,136	unread	
+0x8d8680	other	5	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8d8690	other	702	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8d86a0	other	351	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x8d86b0	other	351	48,49,136	unread	
+0x8d8a60	other	351	48,49,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8d8ab0	other	40116	48,49,70,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8d8b40	other	33285	48,49,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8d93c0	other	351	48,49,136	unread	
+0x8d9550	other	37	48,49	unread	
+0x8d98c0	other	34531	48,49,70,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x8da0e0	other	600	75	irrelevant	coin update tail: a resource lookup for the effect call 0xdca230 (presentation)
+0x8da370	other	141624	28,36,48,49,70,75,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x8da380	other	356	48,49,136	unread	
+0x8da590	other	351	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8da6a0	other	351	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x8da9e0	other	356	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8da9f0	other	356	48,49,136	unread	
+0x8dad20	other	351	48,49,136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8dad40	other	702	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x8dad60	other	356	48,49,136	unread	
+0x8daea0	other	351	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0xd5db50	actor base and collision object glue	32169	28,48,49,75,136	ported	atan2 to a 32-bit angle (pure math; used for model rotation and slopes, 0 here)
+0xd5f030	actor base and collision object glue	356	48,49,136	ported	actor creation machinery (see 0xd642e0)
+0xd5f140	actor base and collision object glue	356	48,49,136	ported	actor creation machinery: insertion into the execute list by priority (see 0xd642e0)
+0xd5fc80	actor base and collision object glue	13246	28,49,70	ported	track follower straight piece (claw.md 'The track follower'; claw.h, checked every update): curved pieces / turn-round / leaving the track absent here
+0xd60870	actor base and collision object glue	69	28,49,70	unread	
+0xd61050	actor base and collision object glue	69	28,49,70	unread	
+0xd62670	actor base and collision object glue	13246	28,49,70	unread	
+0xd642e0	actor base and collision object glue	356	48,49,136	ported	actor creation from a pool (with 0xd5f030, 0xd5f140, 0xd7b280): the note-block bounce actor made by a landing (BobBlocks t0 / maker)
+0xd7b280	actor base and collision object glue	351	48,49,136	ported	singleton getter used by the actor creation (see 0xd642e0)
+0xd81e60	actor base and collision object glue	1	48	ported	the head bump passed down a stack, read in full 2026-11-15 (mach3; chamber.md): stop when the owner did not rise AND +0x258 < 0 (non-zero only if its top updated after it and before the bumper: frame end zeroes it), head < the last owner's head (FLT_MAX first), vy>0 -> 0, follow feet owner; chamber.h ch_stack_bump / ch_r258_neg. Not modelled: the enemy-class +0x524 & 0x4000010 exception, the held exit (+0x338 -> +0x10), Bob-omb bumpers (acc13) the loop has no count (no counter compare in 0xd81e60..0xd82178): chamber.h's bound of 8 owners removed (CH_NITEM + 2)
+0xd822a0	actor base and collision object glue	13708	75,136	ported	solid_squash up/down (read in full 2026-11-17; called with param 2 = 0): core+0x2b8 & 0x60020 clear, feet hit, head hit or bit 22 (SolidHit.sq), shapes as main+0xd827a0, owner y steps differ by at least 0.01 (main+0x2319308), +0x269 bit 7, then core+0x324 bit 2 or 3
+0xd827a0	actor base and collision object glue	13708	75,136	ported	solid_squash sideways (read in full 2026-11-17): right and left hit bits, core+0x2bc bit 2 refuses, the two chosen records' live-owner shapes, main+0xe207b0 on each, same shape needs +0x26c bit 3, same owner bit 2, else owner x steps differ by more than 1.1920929e-07 (owner's own position, or shape position pointers for some owners), +0x269 bit 7 refuses, then core+0x324 bit 1 or 0
+0xd83ac0	actor base and collision object glue	3398	48	unread	
+0xd83c70	actor base and collision object glue	2927	48	unread	
+0xd83eb0	actor base and collision object glue	2	48,49	unread	
+0xd848e0	actor base and collision object glue	5932	48,49,75,136	partial	contact callback with the stood-on actor: walks down the stack raising the sensor object's +0xc and +0x3d8 of each actor below; not kept by the model (whether the solid query reads them is the solid part's)
+0xd84cb0	actor base and collision object glue	1700	28	unread	
+0xd84dd0	actor base and collision object glue	1738	28	unread	
+0xd84ed0	actor base and collision object glue	3042	28	unread	
+0xd84ff0	actor base and collision object glue	9	28	unread	
+0xd850f0	actor base and collision object glue	9	28	unread	
+0xd85100	actor base and collision object glue	36534	48,49,70,75,136	ported	resolves an actor handle to a live actor (pure)
+0xd853f0	actor base and collision object glue	35243	48,49,70,75,136	ported	the world-state crush test, read in full (acc6): fires only on the update a world-state bit differs (the flip); per height the nearest record of main+0x1077c40 crushes when its kind is 8 or 0x2b and flat. Later deaths come through the squash path with the coin blocks as static tiles (chamber.h CH_FLIP / CH_END, solid.h SolidTiles.blk). chamber.h ch_crush_seg2. (acc12) The loose coin runs it too (same object class main+0x28c5118 at *(actor+0xd00), box {8, 8, 6} read in coinL_trace: one segment x - 4 .. x + 4 at y + 8; death through its vtable +0x2e8 = main+0x128d330): chamber.h CH_COIN_FLIP
+0xd85830	actor base and collision object glue	13	48,49,136	ported	the crush test's geometry: crush.md; acc5: the ends are rebuilt round the middle from the length and the feet record's angle (record +8; 0 here, cos 1 sin 0), chamber.h ch_crush_seg
+0xd85ac0	actor base and collision object glue	13	48,49,136	ported	crush object helper (crush.md): reached only on a flip
+0xd85ae0	actor base and collision object glue	25	48,49,136	ported	calls the object's vtable +0x18 (the crush object's test), see crush.md
+0xdbe0c0	managers	698	36,48,49,136	unread	
+0xdca230	other	300	75	irrelevant	an effect (sparkle) at the coin, only with fewer than 500 of them: presentation
+0xdd0d00	other	13369	48,49,70	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe00ae0	other	4	28,36,136	unread	
+0xe18530	other	5	136	unread	
+0xe188f0	other	10	136	irrelevant	resets a core's hit records (valid 0, segment -1 ...) at construction; read in full 2026-11-17
+0xe19380	course collision query	369472	48,49,75,136	irrelevant	empty function (returns)
+0xe19390	course collision query	27309	48,49,75,136	partial	solid_query: SOLID_VERT_PORT (solid2): feet+head at y0, e1de50, recast the side moved toward, e1de50 again (both passes); squeeze after the final casts, only without a +3 head record; ceiling flag = last head cast wrote any record, or bit 22; bit 16 for an owned +3 head record; bit 23 from the final e1de50 (hdec); contact slots l. 1572-1693 read (see solid.md). Not ported: slope paths, the snap-down; (solid4) the stuck test after the final pass and main+0xe1fc00 read in the machine code (0xe1b020..0xe1b4ac, 0xe1be24..0xe1bf64): solid_stuck, core+0x2bc bit 8 / +0x658 bit 38, the place back to px, py; the next query starts from +0x304 (l. 86-90, the caller); (acc12) step 9, the rider-list joins (main+0xe20230 + relink, and the handle words +0x330..), is skipped while core+0x2bd bit 0 (the stuck bit) is set: item.h ITEM_STUCK_NOLINK (not checked in the machine code); (acc14) core+0x308/+0x30c written once, at the first vertical pass (LAB_00e1a150), the record-choice reference for the whole query (SOLID_REF308); the owners' stuck bits 0xe1be28..0xe1bf64 now modelled (SOLID_OWNER_STUCK: a chosen record whose owner's latest query was stuck frees the mover; owners = items); not ported: the actor-byte-1 path (mid-height segment query)
+0xe1bfe0	course collision query	43145	48,49,70,75,136	ported	core vtable +0x30: saves this update's records as last update's (core+0xa08..) and clears them; in solid.h SolidHit starts empty and the last update's facts come from the callers (feet_last, ground_last, side_last)
+0xe1cd80	course collision query	177694	48,49,75,136	partial	the ray (S 0.02 back -> E) for every sensor; the cell rectangle for tops on the feet only (solid_top_in_cells); boxes, sides and heads not cell-tested; (acc14, read l. 305-322) the slots' records are chosen by the distance of their places from core+0x308/+0x30c, the query's first place, in every cast of the query (recasts and final pass included): solid.h SOLID_REF308 (acc17) its end, l. 343-467 (the opposite direction's chosen slot, version level >= 5 path) read and ported for the feet / head pair: solid.h SOLID_OPP_PASS (solid_opp_pass); NOT for the right / left pair. The head and side casts now meet the boxes and carrier sides in its visiting order (SOLID_CAST_ORDER).
+0xe1de50	course collision query	67958	48,49,75,136	ported	solid_resolve: read in full; slots, +2, py+c <= feet place, -8 limit without +2, bit-22 branches, param 5 -> core+0x2b8 bit 23 (SolidHit.hdec); l. 261 equal slots + head owner's core+0x2ba bit 7 ON since acc9 (SOLID_HDEC_RESOLVE 1, SolidBox.hdec). Slope branch (feet angle != 0) unreachable here
+0xe1e4a0	course collision query	54618	48,49,75,136	ported	the squeeze search: with param 3 (main+0xe1de50's slope push) nonzero it only passes it on with core+0x2b8 bit 30/31; otherwise it needs a feet record angle different from the head's flipped angle: every floor and ceiling here is flat (0 / 0x80000000), so it returns with nothing (solid_query does nothing for it)
+0xe1ee80	course collision query	55118	48,49,75,136	ported	side sensor replacement (core+0x360 + 0xc d, flag +0x390): two downward (mask 8) and two upward (mask 4) segment queries at the side; it replaces the sensor only for a ground angle != 0 or a ceiling angle != 0x80000000; all flat here, so the side sensors stay as given (solid_query)
+0xe1f4a0	course collision query	27809	48,49,75,136	ported	solid_query's side resolution: only records with +3 push (contacts do not); both: higher slot wins, equal slots: the one with +2 if only one, else the middle (core+0x2bc bits 0/1 cancel a middle move: 0 here); one: its +0x14; the slope correction after it needs a feet record angle != 0 (none here)
+0xe1f920	course collision query	27809	48,49,75,136	ported	the sides' vertical part: 0 unless the chosen feet record (or, without feet, the head record) has a slope angle; every record angle here is the direction's own, so 0 (solid_query: y = y_cast)
+0xe1fc00	course collision query	54618	48,49,75,136	partial	core+0x2b8 flag bits per side (word 1 bits 4/5 by the core's vtable +0x40, bits 26/27 with +3, bits 28/29 with an owner); kind 0x17 conveyor speed (none here); solid.h reports only SOLID_WALL_L/R
+0xe20230	course collision query	11573	48,49,75,136	ported	the contact-callback / feet rider-list link test (solid.md; 2026-11-15 mach2: the feet link of condition 5 modelled for riding and the spring scan: item.h item_feet_link, chamber.h bob_link)
+0xe204a0	course collision query	2765	48,49,136	ported	record test used by the contact callbacks: false for angle 0 with flag bit 3 or angle 0x80000000 with bit 2; only on the callbacks' path (not modelled, solid.md gaps)
+0xe207b0	course collision query	355787	48,49,75,136	partial	read in full; contact-list check via owner_on; owner core +0x2ba bit 7 (2b8 bit 23, SolidHit.hdec) bypasses the list (solid2; needs the item part to keep Item.hdec, chamber.h CH_OWNER_ON); other branches as before
+0xe20970	course collision query	156068	48,49,75,136	partial	read in full: kind 5 refused for every chamber sensor (static table drops coins); +0x268 bit 22 rule applied by item.h; other mask/flag pairs inactive for the chamber's sensors (listed in solid.md); (acc11) class word field 0x200000 refused when byte 2 of the side's mask word has bit 7 (bit 23: the mark main+0x1290160 sets around its probe; chamber.h ch_coin_inwall)
+0xe20cc0	course collision query	229368	48,49,75,136	ported	handle -> actor lookup (the actor table at *(main+0x2a51a60)+0x30, checks +0x52 and +0x30 == handle, type test): solid.h identifies owners by id (serial)
+0xe212b0	course collision query	21167	48,49,75,136	ported	solid_prefer: farther replaces, nearer never, equal: invalid/+3 clear old, priority table main+0x23c8a14 (solid_prio), owner 0 / slot > 4 refuse, else yes when last update's chosen record (core+0xa08.., shape at +0xa30) is the new shape or that old shape's owner (+0x278) is the new shape's owner (read in the instructions 0xe21458..0xe2146c; acc7: the old shape may have left the lists, SolidSensors.last_owner); kind 0x18 special case not needed (no kind 0x18)
+0xe214e0	course collision query	6	48	partial	finds the next valid slot record (used by main+0xe1cd80's +3 pass and the l. 920 recasts); solid_choose covers the choice, the +3 pass with the global mode < 5 is not ported (acc17) read in full: the first valid slot at or above the start, then the higher ones by main+0xe212b0 on the places' distances: solid.h solid_next_slot, used by solid_opp_pass for feet / head; the side pair and the version level < 5 path are not ported.
+0xe21740	course collision query	367529	48,49,75,136	ported	solid_static_cast's cell step: the static cell (grid at *(*(*(*(actor+0x48)+0x140)+0x90)+0x18), solid_static.h), return at once on a record, else main+0xe28230's cell (out of the area only: never here)
+0xe218d0	course collision query	716467	48,49,75,136	ported	solid_static_cast / solid_offer: the cell's list in order, filters, the shape's test, slot (+0x2e4, 1 -> 2), distance from E, main+0xe212b0, record +0x14/+0x18; the touch list is bookkeeping; lists +0x18/+0x30 empty here
+0xe21e30	course collision query	1556	48,49,75,136	ported	the sensor's step: (x - px) + (sensor middle now - before); the sensors do not change size here, so E.x - S.x for feet/head (solid_box_ray2_w)
+0xe21f70	course collision query	61409	48,49,75,136	ported	stale-shape test (param 4 = 1 from main+0xe2e770 boxes and main+0xe2b3c0 polylines): returns 1 (record dropped, shape still touched) for shapes without attribute bits 0x700000 or for the kind switch (7/9/8/0x1c/0x10/0x16: not the chamber's shapes), else for dirs 2/3 when +0x2e0 bit 2 is clear (owner not updated this frame) and the shape's vertical step minus the sensor's is beyond 1e-5 the wrong way; sides never. solid_box_stale_drop, solid_top_stale_drop (solid3)
+0xe22210	course collision query	6	136	ported	the blast's walk (read 2026-11-15 mach2): box from->to in steps of 8, x inside y, rotated by angle (0 here), grid lookup; tile shapes: break from the head side + coin loosen 0xe272a0 (all=1); other shapes touched (not here); order = ch_coin_spawn's
+0xe237e0	course collision query	11573	48,49,75,136	irrelevant	a kind 0x14 rule (conveyor-like, by sensor mask +0x399 bit 0): no kind-0x14 shape is in reach of the chamber's sensors (the 0x08100714 tiles are beyond the right wall / above row 117)
+0xe238d0	course collision query	371	48,75,136	irrelevant	returns core+0x188 (the actor; accessor)
+0xe238e0	course collision query	620	48,49,75,136	irrelevant	returns core+0x188 (the actor; accessor)
+0xe24160	course collision query	1058	48,49,136	irrelevant	constructor of the collision core (vtables, lists): construction only
+0xe24630	course collision query	6211	48,49,75,136	partial	dispatches a shape's callback for a direction (+0x388 sides, +0x380 head, +0x378 feet) at the end of each sweep, for the shapes that joined the first touch list (main+0xe26fa0: any line-test hit, chosen or not, outside the first vertical pass). Ported: the carrier top's foot callback 0x13db390 (SolidHit.ftop, CH_LIST_TOUCH, mach4), the carrier sides' wall callback 0x137ffa0 (SolidHit.stouch, CH_SIDE_LAUNCH, mach4; acc8: run between the query and main+0x1079e20's flags, bob.h bob_collide_q / _post), the note-block boxes' feet callback (the block's contact handler 0x138ceb0; acc8: every note box the final feet cast hits, solid.h solid_feet_cast's left-edge tile); crush callbacks as solid_crush_bit; P-switch box side callback not read
+0xe246d0	course collision query	13090	48,49,75,136	ported	solid_crush_bit: per reported hit, bit d of core+0x324 when shape +0x268 bit 16+d, or (head: +0x26a bit 2, feet: +0x26a bit 3) or the owner's callback +0x3a0/+0x398/+0x390 (main+0x107c8f0/0x107c8c0/0x107c880: the owner's +0x6e8 step, x for sides (<0 right, >0 left), y < 0 head, y > -0.0 feet) says so and the core's vtable +0x48 gives the actor; also core+0x350+4d = max(.., shape +0x3ac). Read in full 2026-11-17
+0xe24900	course collision query	15391	48,49,75,136	partial	a shape's callback dispatch (main+0xe24990) then unlinks the shape from the core's list: the owners' contact callbacks (crush tests use main+0xe246d0, solid_crush_bit)
+0xe24960	course collision query	15391	48,49,75,136	partial	pointer-to-member call (the shape callbacks +0x378/+0x380/+0x388/+0x390..); the callbacks that matter here are the crush ones in solid_crush_bit
+0xe24990	course collision query	15391	48,49,75,136	partial	a shape's contact/hit callback for the core (611 lines; mask +0x398 bit 28 path for tiles, the owners' notifications): only the crush effect is modelled (solid_crush_bit); read the start only
+0xe258d0	course collision query	21	136	ported	(acc10) for a tile shape whose kind word (main+0xe25b80) is 7..9 (a coin tile answers 8 while the P-switch is on): main+0xe4f830(.., side 2, break 1, ..) makes a block actor (profile 43), marks the shape +0x270 bit 2 and the toucher's result bit, the tile leaves the map; sub-kind 3 (not here): the switch/player paths. chamber.h ch_brk_*
+0xe25b80	course collision query	822600	28,36,48,49,70,75,136	ported	kind word: with *(main+0x2bf8d58)+0x28 set (from the start of 4,931) a coin tile (kind 5 sub 0) answers the area's +76 = 0x08100008 (solid kind 8); nothing queries after the crush on 4,931 in the model (chamber.md 'The switch frame')
+0xe26020	course collision query	13090	48,49,75,136	partial	pointer-to-member call (shape callback), as main+0xe24960
+0xe26110	course collision query	6211	48,49,75,136	partial	pointer-to-member call (shape callback), as main+0xe24960
+0xe26230	course collision query	60822	36,48,49,70,75,136	irrelevant	clears a shape's four rider lists (+0x300..+0x348) before its update; the model keeps no rider lists (the ride is computed from the rider's own record)
+0xe26430	course collision query	65045	36,48,49,70,75,136	ported	unregisters a shape from every cell (nodes back to the pool) and from the core lists; with main+0xe265e0 this re-appends a moving shape at the tail of its cells each time it re-registers: the visit order of actors' shapes = their last re-registration order (solid.md); solid.h keeps statics first and the older tie rules for actors (acc17) the order it gives is used by every cast now: feet (solid_dyn_sort), head and sides (SOLID_CAST_ORDER, solid_hit_order), with last frame's order for owners not yet updated (SOLID_PREV_RANK) and a box keyed by its own owner's rank (SOLID_BOX_RANK).
+0xe265e0	course collision query	60018	36,48,49,70,75,136	ported	re-registration of a shape: main+0xe26430, then the cells of its bounding box +0x258..+0x264 (union now/before): w = (R - L) - 0.01 (0 if not positive), cells floor((L - e)/16) .. floor((w + L)/16), e = 0.01 if w <= 1e-5 (solid3: solid_reg_cells, used by solid_top_cells4/solid_box_cells4/solid_side_cells4; side casts test only shapes in their cells, SOLID_SIDE_CELLS); nodes appended at the tail; the append order (statics first, actors by last re-registration) is only partly used (acc17) see main+0xe26430: the append order is used by every cast.
+0xe26e80	course collision query	144619	48,49,75,136	ported	the same handle -> actor lookup as main+0xe20cc0 (used by main+0xe207b0 for shape +0x280)
+0xe26fa0	course collision query	24451	48,49,75,136	partial	first touch list (+0x128): nothing while core+0x180 bit 0 (the first vertical pass, main+0xe19390 l. 655-690), the side's flag word bit 0, or the shape already listed; needs the side's callback. Used: carrier top feet list (ftop), carrier side launch (stouch) (mach4), note-block boxes under the feet (acc8: any box hit registers, chosen or not; the widened box test is inclusive, so a feet end exactly on a tile edge registers the left tile too); rider list: only the feet list is used (side/head rides seen 0)
+0xe270b0	course collision query	24431	48,49,75,136	ported	(acc10) links the shape's crush node (+0x198) into the core's crush list (+0x148) for this hit unless core+0x180 bit 0 (the first vertical pass of main+0xe19390), a global bit, the node already linked, or the record's +3 clear (the e21f70 'record nothing' case, the trailing-sensor contact) with the sensor's +0x39c bit 5 clear; main+0xe1cd80 runs the list (main+0xe246d0) at each sweep's end with that sweep's dir: solid.h SOLID_CRUSH_NOFIRST (no crusher bits from the first pass) and the memo's per-cast crush bits
+0xe27190	course collision query	28	136	partial	kinds 7/9 (blocks) rule for main+0xe22210's query (core+0x3b0 bit 29 path): 28 entries; not read in full
+0xe272a0	course collision query	21	136	ported	coin loosen (2026-11-15 mach2): shape class low byte 5 (not 0x100): tile at point+(dx,dy) -> empty (main+0x1c9d280), coin actor profile 75 spawn kind 9 at point+(dx,dy-8) via main+0x13a0e90; here only from the explosion walk 0xe22210 (ch_coin_spawn)
+0xe28230	course collision query	585695	28,48,49,75,136	irrelevant	returns a cell only for squares outside the area's bounds (the out-of-area wall); the chamber's sensors never leave x 48..384 (solid.md, The grid)
+0xe288d0	course collision query	13408	136	irrelevant	sets a grid object's +0x74 (a state value) and moves it between the grid manager's lists (main+0xe29f40 / the pending list, as main+0xe2a020): bookkeeping of the Bob-omb's grid entry, no shape geometry or record
+0xe29f40	course collision query	92289	48,49,70,75,136	irrelevant	unlinks a shape's node from one of four cell lists (grid bookkeeping; the effect on visit order is described with main+0xe265e0)
+0xe2a020	course collision query	95406	48,49,70,75,136	irrelevant	queues a shape in the grid's pending list (+0x70) and clears a cache; bookkeeping
+0xe2af50	course collision query	395	36,48,49	partial	vtable +0x30 (class A'): +0x60 then sets +0x2e0 bit 1, as main+0xe2e260
+0xe2afa0	course collision query	19407	48,49,70	ported	class A' vtable +0x38: tail-calls +0x70 (main+0xe2c2f0, the shape update); see there
+0xe2afb0	course collision query	5491	48,49,75,136	ported	polyline segment test: parallel skip (|dot| >= 1 of the normalised directions), main+0x29a2a0 < 1e-5, hit A + s(B - A) (solid_seg_hit, solid_los_poly)
+0xe2b3c0	course collision query	83387	48,49,75,136	partial	solid_top_feet (one-segment feet top), solid_side_ray (one vertical side), solid_ow_head (one-way ceiling head): cross tests, margin (solid3: the sensor's move is E - S with the ray's 0.02 back step; the conditions on core+0x2c0 bits 24/25/13/0, +0x2b8/+0x2c0 bits 30/31, mask bit 30, angle: solid.md 'solid3 round'), previous segment, extension, ray; main+0xe21f70 (param 4 = 1) acts for dirs 2/3 only: solid_top_stale_drop written (SOLID_STALE_TOP), not yet kept; multi-segment choice not in the model
+0xe2bf10	course collision query	8046	48,49,136	irrelevant	returns the segment count +0x3c0 (accessor)
+0xe2bf30	course collision query	746	36,48,49,136	ported	class A': copies now -> before (offsets, angle, segments): what SolidTop/SolidSide p* fields are
+0xe2bfe0	course collision query	35271	36,48,49,70,136	ported	the shape's bounding box +0x258..: the current segments' ends pushed out by the margin +0x3e0 in the sign of each segment's normal, united with the previous segments' ends (not widened); read 2026-11-17 (acc14) in the decompile: tops (solid_top_cells4) and carrier sides (solid_side_cells4, SOLID_SIDE_NOWM: the model had widened the union)
+0xe2c2f0	course collision query	34920	36,48,49,70	partial	the shape update: calls 0xe2c870 for four rider lists; only the feet list modelled (side/head rides seen as 0). acc9: shape now/before copies written in the owner's update (CH_TOP_PREV), a rider is ridden by the first shape update after its query only (CH_RIDE_ORDER; seen, the list code not read)
+0xe2c390	course collision query	35271	36,48,49,70,136	partial	class A shape geometry update: rotation by +0x2f8 (0 here) and the segment copies; solid.h takes the segments from the caller (SolidTop/SolidSide)
+0xe2c870	course collision query	139680	36,48,49,70	ported	solid_seg_ride (solid.h): the rider step operation for operation; shape +0x268 bits 0/1/3, +0x368 and core+0x394 bit 28 are constant here (clear / 1 / clear, seen in the dumps)
+0xe2ccf0	course collision query	13156	48,49,75,136	partial	calls 0xe32dd0 (see there)
+0xe2cf70	course collision query	351	48,49,136	irrelevant	class A' shape setup (position pointers, offsets, segment table): construction; the geometry comes from the callers / solid_static.h
+0xe2d150	course collision query	47923	28,48,49,75,136	ported	segment query filter: query mode 0 needs the attribute's 0x700000 field, the ignore list, attribute 0 / +0x2e0 bit 0 refuse; with a core main+0xe207b0 (no chamber query has a core); solid_tiles_seg / solid_actors_seg apply it
+0xe2d2e0	course collision query	146176	28,48,49,75,136	ported	the course segment query, read in full: solid_tiles_seg (tiles flag), solid_actors_seg / solid_los_blocked (actors flag), cells of the segment's box, nearest hit from A; used by the claw's sight (main+0xd84ff0), main+0xd83ac0, main+0xd83c70
+0xe2d600	course collision query	477454	28,48,49,75,136	ported	per-cell walk of main+0xe2d2e0: list 0 (lists 1/2 only for query modes 3/4), tiles (+0x288) with the tiles flag, owned shapes with the actors flag, main+0xe2d920 each
+0xe2d920	course collision query	47923	28,48,49,75,136	ported	per-shape step: main+0xe2d150, the shape's +0x40, the query's filter object (+0x10, vtable +8), nearest by squared distance from A; within 1.19e-07: angle test; (acc11) with a core (query +0x88: main+0x107a850's queries have the mover's bg-check) each asked side d is first put to main+0xe20970(core, shape, d) and main+0xe21f70(core, shape, d, 0) (instructions 0xe2d96c..0xe2dac8): the shape is ray-tested only when some side passes. chamber.h ch_crush_q, ch_coin_inwall (acc17) its end (l. 117-153) read again for ties: within 1.1920929e-07 the new record replaces unless its angle term is below the kept one's (which starts at 0 and is only written by a tie): of records of one kind at one distance the last visited stays: chamber.h ch_crush_tie (CH_CRUSHQ_TIE) for a coin against an actor's box; other tied pairs are still refused (CH_GU_CRUSHQ).
+0xe2e260	course collision query	406	48,49,136	ported	class B slot 6 at frame start: +0x60 (main+0xe2eb10: now -> before) then +0x2e0 |= 2; called from main+0xe245d0 after +0x2e0 = 0 (solid2)
+0xe2e2b0	course collision query	24395	36,48,49,70	ported	class B vtable +0x38: tail-calls +0x70 (main+0xe2edd0, the box update); see there
+0xe2e2c0	course collision query	10655	48,49,75,136	ported	box segment test: A inside (vtable +0x50, when query byte 2 clear) counts, then the four faces as main+0xe2afb0 (solid_los_box_i)
+0xe2e770	course collision query	32107	48,49,75,136	partial	zero-width sensor -> +0x90, else +0x98; main+0xe21f70 drop; trailing contact with the other-side bit condition; its step test reads owner +0x234 - +0x308, i.e. WITH the ride (SOLID_CONTACT_RIDE, 2026-11-15; settles 002a01110f 221 at 4,448); the box's step from the centroid (position + offset + 0x2d0, now - last) taken as B - pB / L - pL; rider/contact registration (0xe26fa0/0xe270b0) not modelled beyond the feet ride
+0xe2eaf0	course collision query	8030	48,49,75,136	irrelevant	returns the segment count +0x3c0 (accessor)
+0xe2eb10	course collision query	1113	48,49,136	ported	class B: copies now -> before (offsets, angle +0x2fc = +0x2f8, the segments): what SolidBox.pL.. / the static boxes' before = now are
+0xe2ebc0	course collision query	25808	36,48,49,70,75,136	partial	class B vtable +0x68: the bounding box +0x258.. (now and before); used for the grid cells; solid.h cell-tests statics and actors' tops, not actors' boxes and sides (their own tests need E at or inside them, which lies in the searched cells)
+0xe2edd0	course collision query	25101	36,48,49,70,75,136	ported	class B box update: segments (0xe318c0), bounds (0xe2ebc0: now from position +0x290, last from +0x298 -> actor+0x196c = the owner's place at its previous update, whether the box was registered then or not: checked on six cls610 dumps, SolidBox.pL..pT), 0xe30960 for the four rider lists (feet only act here), 0xe26230, re-registration. When it runs relative to a rider is the frame order (item part)
+0xe2f490	course collision query	1284	48,49,75,136	ported	read in full and against the recomp's machine code (solid2): right c_right - b <= rel, left rel <= -(a - c_left), rel = main+0xe21e30's sensor step minus the shape's centroid step, both beyond 1e-5; solid_box_ray2_w
+0xe30960	course collision query	100404	36,48,49,70,75,136	ported	solid_box_ride / solid_ride (2026-11-15 ride round): the box class's rider move, followSegment (the same arithmetic as 0xe2c870) on the chosen record's segment (0 = the top face (L,T)->(R,T) for feet), segment < 0 adds 0; +0x268 bits 0/1/3, +0x368, rider flag bit 28 constant here; the kind-19 (rotating) branch is not reached. Checked: 2201000080 item 172 at 4,016, 0400480100 229 at 3,016 (the plain step L - pL is one ulp off there); chamber.h now calls solid_ride
+0xe310d0	course collision query	707	48,49,136	irrelevant	class B shape setup (position pointers, offsets, attribute 0x700000 field = 0x100000): construction
+0xe312c0	course collision query	24	48,49,136	ported	point inside a box, read in full with the output (acc6): closed half-planes; the output byte is set when A lies within 1e-5 of a face (main+0xe2e2c0 then tries the faces first and falls back to a hit at A): chamber.h ch_cq_box
+0xe318c0	course collision query	25808	36,48,49,70,75,136	partial	class B +0x78: faces from the definition, centroid, sets +0x2e0 bit 2 (solid2: the stale-shape rule keys on it)
+0xe31dc0	course collision query	2730	75,136	ported	point-sensor box test: main+0xe31e40, record +3 from the caller; solid.h: point head -> solid_box_ray
+0xe31e40	course collision query	2730	75,136	ported	solid_box_ray (the plain box test, all four directions); used for a point head (Bob-omb) on boxes and tiles
+0xe32120	course collision query	29377	48,49,75,136	ported	dispatch: dirs 0/1 and the head (core+0x3af bit 0 clear: core+0x3ac = 0 in the heap dump) -> +0xa8 = main+0xe32260, the feet -> +0xa0 = main+0xe321c0 (solid_box_ray2_w for widths, solid_box_ray for a point head via +0x90)
+0xe321c0	course collision query	16074	48,49,75,136	ported	feet on a box: the face whose angle equals core+0x20 goes to main+0xe32260; core+0x20 is always 0 here (snap-down reading, solid.md) = the top face's angle, so the feet always take main+0xe32260 case 3 (solid_box_ray2_w)
+0xe32260	course collision query	29377	48,49,75,136	partial	solid_box_ray2_w: all four cases, widening, +4 start, inside-within-8, pushed-through, +0x88/+0x50 refusal; the relative step is taken as E.x-S.x minus the box step, not main+0xe21e30's
+0xe32980	course collision query	13744	36,48,49,70	irrelevant	RTTI type test (is-a)
+0xe32dd0	course collision query	13156	48,49,75,136	partial	a single segment with open ends lengthened by half the sensor's size (solid_top_feet, solid_side_ray, solid_ow_head); neighbour test for multi-segment shapes not ported
+0xe33910	course collision query	131685	36,48,49,70,75,136	ported	inserts a shape's node at the tail of a cell's list: list 1 for tile-less kinds 4-6/0x21/0x22, list 2 with +0x26c bit 6, else list 0: every chamber shape is in list 0 (heap dump), which main+0xe218d0 always visits; solid_static.h keeps that order
+0xe4ef00	area	356	48,49,136	partial	the hitting actor's category for the block-hit event (from its profile flags +0x368 / table main+0x23c9860); not read in full
+0xe4f830	area	356	48,49,136	partial	(acc10) builds the block actor's spawn word (bit 0 hit, bit 8 break from param 6, side << 4, the hitter's player +0x288 << 12 + 0x1000 (0xff: none), ...; 0x620121 in the dumps) and creates it (main+0xd642e0); the note-block path (param 6 = 0) as before; the profile choice main+0xe4fb50 not read (43 seen)
+0xe4fb50	area	356	48,49,136	partial	fills the block-hit event by the tile's kind (7 = blocks, sub-kinds) with the hit point; the note-block case is modelled by the callers; not read in full
+0xe57000	area	356	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe5bf70	area	4	48,49,136	partial	area event filter by event type (6/7, 0x5d/3, 0x57..0x5a): 4 entries, part of the block-hit event chain; read the start only
+0xe5c0c0	area	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe5c1b0	area	35	48,49	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe5f320	area	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe60f80	area	37	48,49	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe64c00	area	2	136	irrelevant	sets a queued entry's parameter table and a float by type 1..5 (4.0, 1.0, 3.0, 5.0 ...): the block-hit event's presentation as read; 2 entries
+0xe65100	area	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0xe65290	area	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1047c10	other	16149	48,49,70,75,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1047cd0	enemy states	0	-	ported	(acc17, read) the Carried handler's vtable +0x78: answers 8 (no hit); asked only with the attack's bit in +0x6a8 (a lit fuse): that case is not modelled
+0x1047d20	other	9	28	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1047d40	enemy states	0	-	irrelevant	(acc17, read) the state handlers' default vtable +0xb0: returns 1
+0x1047df0	other	9	28	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1047e10	other	224	136	ported	Turn's body: speed, target, +0x540 latch, back to Walk when +0x53c == 0 (the model flag main+0x11d8b10 is constant 1)
+0x104dc80	other	4	48,49,136	unread	
+0x104de80	other	32	48,49,136	unread	
+0x104df20	other	36	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x104e6b0	other	2	48,49	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x104fba0	other	4	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x104fbd0	other	32	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x104fc00	other	4	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x10509b0	enemy states	35	28,136	ported	state 0 enter, base version (same plain case as 0x10837e0)
+0x1050aa0	enemy states	5854	136	ported	state 0 object vtable +0x30: the sub-state machine's execute (enter pending, update, count +0x2c): bob_step_pre / bob_walk_exec
+0x1050ab0	enemy states	6	28,136	ported	state 0 exit: sub-state machine to none, obj+0x68 = 0, +0x528 bit 25 cleared (bob_exit_state)
+0x1050b30	enemy states	5885	136	ported	state 0 object: returns its sub-state machine (obj+0x20); accessor
+0x1050c20	enemy states	63	28,136	ported	Walk enter: animation call 0x11da000 (presentation), +0x284 = 0 (bob_s0_set_sub)
+0x1050c60	enemy states	5630	136	ported	Walk update (bob_walk_exec): +0x274 = 0.5 dir, +0x278 = 4 dir, limit/gravity, acc 0; Turn on +0x658 bit 14 or +0x528 bit 27; the ledge path (obj+0x68 bit 0 with vtable +0x1c0 = 0x1051280) is U: never entered
+0x1050d40	enemy states	36	28,136	irrelevant	empty function (Walk exit)
+0x1050d50	enemy states	30	136	ported	Turn enter: +0x26c ^= 1, +0x53c = 8, +0x540 = 0, +0x284 = 0 (bob_s0_set_sub)
+0x1050d80	enemy states	224	136	ported	Turn update (bob_walk_exec): 0x10512b0 decides; the model's flag (model vtable +0x208 = main+0x11d8b10) returns 1, so only +0x53c == 0 counts; the ledge path U
+0x1050e00	enemy states	28	136	irrelevant	empty function (Turn exit)
+0x10512b0	enemy states	224	136	ported	thunk of 0x1047e10, Turn's body (bob_walk_exec); the model flag is the constant 1 of main+0x11d8b10
+0x10512c0	enemy states	5630	136	ported	state 0 vtable +0x1d0: Walk speed 0.5 (bob_walk_exec)
+0x10512d0	enemy states	99	28,136	ported	sub-state node thunk (state 0, enter): dispatch only
+0x1051300	enemy states	5854	136	ported	sub-state node thunk (state 0): dispatch only
+0x1051330	enemy states	99	28,136	ported	sub-state node thunk (state 0, exit): dispatch only
+0x1051c00	enemy states	6037	48,49,75,136	ported	state 12 object +0x30: flag 1 when +0x658 bit 0, sub-state machine execute, obj+0x70 = 0 (bob_bound_exec)
+0x1051c40	enemy states	37	28,48,49,136	ported	state 12 exit: sub-state machine to none (bob_exit_state)
+0x1051c70	enemy states	6001	48,49,75,136	ported	state 12: returns its sub-state machine; accessor
+0x1051c90	enemy states	6037	48,49,75,136	ported	state 12 end test (bob_bound_exec); +0x684 and +0x530 bit 22 branches U; flag 2 (CapBound timer) sets a gap
+0x1051e70	enemy states	5983	48,49,75,136	ported	state 12 vtable +0x140: 1.5
+0x1051e80	enemy states	2248	48,49,75,136	ported	state 12 vtable +0x148: 0.05 (main+0x2318e84)
+0x1051e90	enemy states	846	48,49,75,136	ported	state 12 vtable +0x150: 0.07 (main+0x23191b8)
+0x1051ea0	enemy states	6001	48,49,75,136	ported	state 12 vtable +0x158: 0.8 (main+0x2318a54)
+0x1051eb0	enemy states	28	136	ported	state 12 vtable +0x160: 1
+0x1051ec0	enemy states	36	48,49,136	ported	state 12 end action: 0x1298b90 with a change argument -> state 0 plain (bob_change_state)
+0x1052380	enemy states	6037	48,49,75,136	ported	SideBound body (bob_bound_exec): bounce friction vtable +0x158 = 0.8, clamp FLT_MAX (no effect), colobj+0x1078 >= 0 (always 0), wall reversal, targets, acc
+0x1052660	enemy states	9	28,48,49	ported	SideBound exit for items = 0x1081980 without the +0x52c/+0x528 clears (item.md State 12; item.h)
+0x1052f60	enemy states	136	48,49,136	ported	isKindOf of the change argument 0x28b34b0 (ids 0x2bc5df0, 0x2bc5d48): decides nothing here
+0x10530a0	enemy states	37	28,48,49,136	ported	sub-state node thunk (state 12, enter): dispatch only
+0x10530d0	enemy states	6037	48,49,75,136	ported	sub-state node thunk (state 12): dispatch only
+0x1053100	enemy states	37	28,48,49,136	ported	sub-state node thunk (state 12, exit): dispatch only
+0x10553d0	enemy states	9	28	unread	
+0x10554b0	enemy states	2036	48,49,136	ported	state 16 object +0x30: sub-state machine execute (bob_held_exec)
+0x10554c0	enemy states	8	28,49,136	ported	state 16 exit: +0x524 bit 4 cleared (bob_exit_state), model-dependent clears of +0x52c/+0x520 bit 15/+0x264/+0x2f0 (all 0 here)
+0x10555f0	enemy states	2033	48,49,136	ported	state 16: returns its sub-state machine; accessor
+0x1055610	enemy states	9	28	ported	Carried enter (bob_change_state): acc, spd, vy = 0, +0x524 |= 0x100; the +0x520 bit 13 branch U
+0x10556a0	enemy states	2006	48,49,136	ported	Carried update (bob_held_exec): the carry component +0x390: let go (+0x58) -> WaitInAir; holder gone -> WaitInAir too (+0x520 bit 3 is set) or the normal state
+0x1055770	enemy states	8	28,49,136	ported	Carried exit: hit component +0x2a4 = 0 (hit worker's field), +0x320 = +0x324 = 0, +0x524 bit 8 cleared (bob_exit_state, bob_held_exec)
+0x10557b0	enemy states	3	49,136	ported	WaitInAir enter: acc, spd, vy = 0, timer 10 (bob_held_exec)
+0x10557e0	enemy states	30	49,136	ported	WaitInAir update (bob_held_exec)
+0x1055820	enemy states	3	49,136	ported	WaitInAir exit: hit component +0x2a4 = 0 (hit worker's field)
+0x1055840	enemy states	9	28	unread	
+0x10558a0	enemy states	9	28	unread	
+0x10558d0	enemy states	9	28	unread	
+0x10558e0	enemy states	20	28,49,136	ported	sub-state node thunk (state 16, enter): dispatch only
+0x1055910	enemy states	2036	48,49,136	ported	sub-state node thunk (state 16): dispatch only
+0x1055940	enemy states	20	28,49,136	ported	sub-state node thunk (state 16, exit): dispatch only
+0x1055b20	enemy states	2	136	irrelevant	state 16 vtable +0x158: the model's carry animation (P)
+0x1058190	enemy states	1449	136	ported	state 2 object +0x30: sub-state machine execute (bob_para_exec)
+0x10581a0	enemy states	1446	136	ported	state 2 post-collision hook (vtable +0x38, acc7 read): s2+0x8c bit 2 = +0xcfc bit 24 (note-block launch this update) and not ((+0x658 bit 3 clear, +0x660 bit 3 set) or (same for bit 2)); bob.h bob_state_hook; bob_para_exec ends the descent on it (main+0x1058d00). Was wrongly 'never set'
+0x1058200	enemy states	3	136	ported	state 2 exit: +0x528 bit 2 cleared, model-dependent clears (bob_exit_state)
+0x1058350	enemy states	1446	136	ported	state 2: returns its sub-state machine; accessor
+0x1058540	enemy states	1449	136	ported	parachute update, instruction for instruction (bob_para_exec)
+0x10589c0	enemy states	3	136	ported	Fall (parachute) exit: 0x128f0a0 unless s2 flag 0, roll 0, +0x5e8 0, gravity, limit, spd 0, +0x528 bit 2 (bob_exit_state)
+0x1058c70	enemy states	3	136	ported	parachute end action: +0x520 bit 28 cleared (+0x5c8 +0xc1 = 1: P), the model's animation (P), the normal-state change -> 0
+0x1058d00	enemy states	1449	136	ported	parachute end test (bob_para_exec)
+0x1058d80	enemy states	3	136	ported	sub-state node thunk (state 2, enter): dispatch only
+0x1058db0	enemy states	1449	136	ported	sub-state node thunk (state 2): dispatch only
+0x1058de0	enemy states	3	136	ported	sub-state node thunk (state 2, exit): dispatch only
+0x10590d0	enemy states	7898	49,70	unread	
+0x10590f0	enemy states	7898	49,70	unread	
+0x1059280	enemy states	7898	49,70	unread	
+0x105c940	enemy states	16	48,49,136	ported	isKindOf of a change argument class: pure
+0x105d3c0	enemy states	9	28	unread	
+0x1077390	enemy collision object, Bob-omb	21542	48,136	irrelevant	empty function (ret)
+0x1077560	enemy collision object, Bob-omb	19979	48,75,136	irrelevant	empty function (ret)
+0x1077570	enemy collision object, Bob-omb	9	48,136	irrelevant	empty function (ret)
+0x1077580	enemy collision object, Bob-omb	73	28,136	irrelevant	empty function (ret)
+0x1077590	enemy collision object, Bob-omb	64926	48,75,136	irrelevant	empty function (ret); bob.md "Function notes"
+0x10775a0	enemy collision object, Bob-omb	13440	136	irrelevant	empty function (ret)
+0x1077c20	enemy collision object, Bob-omb	4	48,49,136	ported	returns actor+0xbd0 (accessor)
+0x1077c40	enemy collision object, Bob-omb	25	48,49,136	ported	vtable +0x180: a three-instruction thunk (x0 = actor+0x650, w7 = w6 & 1, w6 = 0, b main+0x107a850; Ghidra runs on into the next function): the crush test's query with tiles AND actors (acc6, crush.md 'The query'; chamber.h ch_crush_seg2)
+0x1077e20	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	vtable +0x2b8: returns 1.0f
+0x1077e30	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	vtable +0x2c8: copies +0x28c/+0x290 (half size) out; accessor
+0x1077e80	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	vtable +0x310: state == 9; never
+0x1077e90	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	vtable +0x318: state == 8; never
+0x1077ea0	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	vtable +0x320: state == 5; state 5 never occurs before 4930 (bob.md)
+0x1077ee0	enemy collision object, Bob-omb	34	136	ported	vtable +0x340: returns the constant at main+0x2318b04; accessor
+0x1077ef0	enemy collision object, Bob-omb	13708	75,136	ported	Bob-omb vtable +0x348: +0x6e8 object's +0x20, null for the Bob-omb -> false: a Bob-omb never passes a head bump down (chamber.md mach3)
+0x1077f10	enemy collision object, Bob-omb	43141	48,49,70,75,136	ported	vtable +0x350: returns the constant at main+0x233a40c; accessor
+0x1077f30	enemy collision object, Bob-omb	13235	48,49,75,136	ported	vtable +0x358: returns 1.0f (the distance limit of 0x1295640)
+0x1077f40	enemy collision object, Bob-omb	47204	48,49,70,75,136	ported	vtable +0x360: returns +0x230 (x); accessor
+0x1077f50	enemy collision object, Bob-omb	47204	48,49,70,75,136	ported	vtable +0x368: returns +0x304 (previous x); accessor
+0x1077f60	enemy collision object, Bob-omb	25312	48,49,75,136	ported	vtable +0x370: returns +0x230 (x); accessor
+0x1077f80	enemy collision object, Bob-omb	35243	48,49,70,75,136	ported	returns +0x230 (x); accessor
+0x1078030	enemy collision object, Bob-omb	24780	48,49,75,136	ported	vtable +0x450: returns 1 (the note-block hold test of the move: always passes; bob_integrate)
+0x10780a0	enemy collision object, Bob-omb	35199	48,49,70,75,136	ported	vtable +0x4e0: (+0x528 & 0x100000) == 0; that bit is never set (OR of +0x528 in the dumps 0x0a004004)
+0x10780b0	enemy collision object, Bob-omb	21573	49,136	ported	vtable +0x4f8: returns 0
+0x1078160	enemy collision object, Bob-omb	43141	48,49,70,75,136	ported	(+0x58 >> 13) & 3: pure
+0x10782c0	enemy collision object, Bob-omb	13440	136	ported	the sensors from the table at main+0x23cb8b0 set 0 (bob_collide's SolidSensors), side top = head - 1 with +0x528 bit 2; other branches never (bob.md)
+0x1078a20	enemy collision object, Bob-omb	13408	136	ported	false (+0x530 bit 0 clear)
+0x1078aa0	enemy collision object, Bob-omb	13408	136	ported	returns 0
+0x1078ab0	enemy collision object, Bob-omb	27309	48,49,75,136	partial	the sensors' collision masks (colobj+0x3a4..+0x3cc, feet word 0x6000000 = SolidSensors.flags): every branch depends on +0x520 bits 13, 23, 24, +0x524 bits 5, 6, 10..18, 22, 23, 31 (never set) except colobj+0x3cc bit 30 (from +0x368 obj byte 2 and +0xcfc bit 1, which is set): what that mask bit does is the solid part's (bob.md). (acc12, seen) for the loose coin the side and head words +0x398 + 0xc * dir are 0x200000 in every record after the creation one (10 coins): main+0xe20970 refuses the carriers' sides (item.h ITEM_COIN_SIDES 0)
+0x1079e20	enemy collision object, Bob-omb	27309	48,49,75,136	ported	bob_collide / item_collide: ground/ceiling/wall flags from the solid query, +0x668/+0x66c, vy = 0, the facing-side 0x4000 rule; mach4: the head branch for an actor with a +0x6e8 resolver whose +0x120 bit 0 is set (items) and vy + +0x258 > 6 (or +0xcfe bit 5): no head flags and no vy = 0 when the head record's owner stands on this actor (item.h item_head_rider_keep; Bob-ombs have no resolver). Not modelled: core+0x3c1 bit 0 (acc17) step 3's bit 3 (the ground's kind == 0x1b) is set from the chosen feet record now (SolidHit.gnote, SOLID_GNOTE): a note block's own box or a note tile's box.
+0x107a850	enemy collision object, Bob-omb	25	48,49,136	ported	the collision object's segment query: ignore list (own shapes), filter main+0x107aa80, main+0xe2d2e0(q, out, A, B, mask, 1, ~p7 & 1); from the crush test tiles and actors both (acc6: ch_crush_seg2)
+0x107aa80	enemy collision object, Bob-omb	4	48,49,136	ported	the segment query's shape filter (tile kind 0xe, kind 7 sub 3 with +0x534 & 5, a shape with +0x269 bit 0, the carrier link in state 8): crush.md's test; nothing else here
+0x107b670	enemy collision object, Bob-omb	21503	48,49,70	unread	
+0x107b870	enemy collision object, Bob-omb	4	48,49	unread	
+0x107b990	enemy collision object, Bob-omb	21499	48,49,70	unread	
+0x107c880	enemy collision object, Bob-omb	346	48	ported	squash callback for the feet (owner's y step > ~0): solid.md (solid_squash)
+0x107c8f0	enemy collision object, Bob-omb	25	48,75,136	ported	squash callback for a side shape (owner's x step sign): solid.md "The squash before the switch" (solid_squash)
+0x107cbc0	enemy collision object, Bob-omb	21503	48,49,70	partial	the +0x6e8 object's flags +0x120 recomputed from its shapes' riders (bit 4 any rider, bit 6/3 rider on ground, bit 7 enemy rider with object mode 0 -> +0x530 bit 5 via 0x128acc0: chamber.h srode; bits 8, 10, 11 from player/rider fields); read in its first half
+0x107e950	enemy collision object, Bob-omb	8402	48,75	unread	
+0x1080140	enemy states	0	-	irrelevant	(acc17, read) the Carried handler's vtable +0xb0: fuse component +0x228 bit 1 -> bit 0 (version level >= 4); returns 1
+0x10813f0	enemy states	0	-	partial	(acc17, read) state 12's hit (vtable +0x50): a tail call of main+0x1298b90(actor, the hit's record). Reached only for reaction 7 (a lit fuse with +0x6a8's bit): NOT ported
+0x1081970	enemy collision object, Bob-omb	5049	136	ported	SideBound update = thunk of 0x1052380
+0x1081980	enemy collision object, Bob-omb	28	136	ported	SideBound exit (bob_exit_state): acc 0, gravity, +0x524 bits 3, 4, +0x528 bit 21; +0x52c bits 0, 19, 25, 28 (never set here) and the model's animation rate (P)
+0x1081e10	enemy collision object, Bob-omb	2	136	ported	state 12 entry with an argument: here only the carrier's SideBound (sub-state 2) occurs (17,741 of 17,741 state-12 updates in the long dumps); CapBound (kind 0) unreachable; guarded by BOB_GAP_SUB
+0x1081e20	enemy collision object, Bob-omb	2	136	ported	explosion start (read 2026-11-15 mach2): flags, +0x53c = 16, unless from state 8: point (x, y+8) on the 16 grid + 8, walks 0xe22210 over the 3x3 box (+-16), the vertical (+-32) and the horizontal (+-32): ch_coin_spawn; big Bob-omb branch not here
+0x1082350	enemy collision object, Bob-omb	30	136	ported	state 4 update: delete request when +0x53c reads 0; 0x128acc0 counts +0x53c down before the execute, so at D+16: explosion phases D..D+15 (16; hit.md corrected 2026-11-15 mach2)
+0x10823e0	enemy collision object, Bob-omb	2	136	ported	returns 1 (state 4)
+0x10837e0	enemy collision object, Bob-omb	35	28,136	ported	state 0 enter (bob_change_state): with the change argument the end of state 12 passes (type 0x28b34b0, its isKindOf 0x1052f60 matches none of the ids tested here) and with none: the plain case; prev state 6/0xf/0x12 U
+0x1083bc0	enemy collision object, Bob-omb	5885	136	ported	state 0 per-update: s0+0x74 = 0; the after-state-1 branch U
+0x10853b0	enemy collision object, Bob-omb	13440	136	ported	the fuse component (actor+0xd20; read in the machine code): called first in the move main+0x1290e30 (0x1290e5c..74); +0x8 counts down (not -1, no player holder), state 1 -> 3 in the same call, 3 with 0 left sends the Die request main+0x128e8f0 (kind 5, cause -1). Lit by Down's enter main+0x1084420 (a breaking block's bump, BOB_BUMP) with 240 (main+0x1085c10): dies on bump + 239 (acc13 BOB_FUSE; 0a92204201, 18c0026110). Spark, sounds, +0x534 bit 29: presentation; +0x15 scroll-edge rule: SMW / 3D World only
+0x1085ad0	enemy collision object, Bob-omb	13408	136	partial	registers/unregisters a component shape in the area lists (0xe2a020/0xe29f40) from an owner its caller passes; which owner the Bob-omb passes and whether anything can stand on the shape is not established (bob.md)
+0x1085bc0	enemy collision object, Bob-omb	13440	136	irrelevant	resets the fuse component's comp+0x228 bits and comp+0x22c (light / sound)
+0x1085db0	enemy collision object, Bob-omb	35951	28,36,48,49,70,136	ported	the enemy class isKindOf: pure
+0x1091f20	other	8402	48,75	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x10bdf90	other	8402	48,75	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x10be860	other	9	28	partial	the carry component's 'can it be taken' (claw.md): the claw's +0x608 == 0, vtable +0x28 / +0x68 (main+0x10bf3c0), the state object's +0xf0; claw.h claw_hit_test and the take (acc17 CLAW_TAKE_STATE for the state part); read in full in acc17 (decomp303 010be860.c); the state objects' +0xf0 answers are claw.md's (a constant 1 except state 5), not reread
+0x10be9c0	other	9	28	unread	
+0x10beb00	other	1700	28	unread	
+0x10beb20	other	11	28	unread	
+0x10bec30	other	9	28	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x10bece0	other	1700	28	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x10bf3b0	other	2006	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x10bf3c0	other	9	28	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage); acc17: read for the take (l. 23-28: state 4 or 0x10 answers 0); claw.h claw_hit_test and, with CLAW_TAKE_STATE, the take in claw_update
+0x10bf570	other	9	28	unread	
+0x10bf640	other	9	28	unread	
+0x10bf6f0	other	13	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x10bf7f0	other	16	48,49,70,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x10bf890	other	25	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1193fb0	other	35243	48,49,70,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x11d8060	model, animation, hit callbacks	35243	48,49,70,75,136	irrelevant	+0x60 bit 1 = (+0x28 != +0x30), +0x30 = +0x28: a model/animation change flag (object of the model, not an actor field the model keeps)
+0x11d8110	model, animation, hit callbacks	74	28,136	unread	
+0x11d81a0	model, animation, hit callbacks	11991	136	unread	
+0x11d8b10	model, animation, hit callbacks	224	136	ported	the Bob-omb model's vtable +0x208: returns 1 (Turn's flag; bob_walk_exec)
+0x11d8bd0	model, animation, hit callbacks	33839	48,49,70,136	irrelevant	empty function (return;), read 2026-11-16
+0x11d8be0	model, animation, hit callbacks	1104	48,70	irrelevant	empty function (return;), read 2026-11-16
+0x11d8c10	model, animation, hit callbacks	136	28,136	ported	trivial: returns 0
+0x11d8fb0	model, animation, hit callbacks	5	136	unread	
+0x11d97d0	model, animation, hit callbacks	35243	48,49,70,75,136	unread	
+0x11da000	model, animation, hit callbacks	65	28,136	unread	
+0x11da410	model, animation, hit callbacks	136	28,136	unread	
+0x11daed0	model, animation, hit callbacks	34943	48,49,70,136	unread	
+0x11db2b0	model, animation, hit callbacks	105429	48,49,70,75,136	partial	pure: a model dimension (8 in model mode 2, else from the animation resource +0x118); 0x136bc50 / 0x1208390 use it for box sizes only with +0x52c bit 7 (not set in the dumped chamber actors: not verified for every input)
+0x11db4a0	model, animation, hit callbacks	9	28	unread	
+0x11e3880	model, animation, hit callbacks	34943	48,49,70,136	unread	
+0x11e3b60	model, animation, hit callbacks	34943	48,49,70,136	unread	
+0x11e3e30	model, animation, hit callbacks	74	28,136	unread	
+0x11e3f30	model, animation, hit callbacks	28	136	unread	
+0x11e3f80	model, animation, hit callbacks	28	136	unread	
+0x11e4010	model, animation, hit callbacks	58	136	unread	
+0x11e49e0	model, animation, hit callbacks	11991	136	irrelevant	pure: an animation slot's flag +0x24 (model)
+0x11e4b10	model, animation, hit callbacks	316422	28,48,49,70,75,136	ported	pure getter: animation resource +0xc4 or the game mode
+0x11e4b50	model, animation, hit callbacks	105729	48,49,70,75,136	ported	pure test: vtable +0x1c0 != 0
+0x11e4b80	model, animation, hit callbacks	539228	28,48,49,70,75,136	ported	trivial getter: slot (this+0x110)[i], i <= 4
+0x1207fd0	model, animation, hit callbacks	13440	136	ported	Bob-omb hit component unregister at the start of its update (e29f40 on its colliders): hit.h hit_pair_key (list order = update order)
+0x1208390	model, animation, hit callbacks	13440	136	partial	Bob-omb hit component register after its query: re-appended in update order (hit_pair_key); with +0x52c bit 1 (explosion start 0x1081e20, +0x53c = 16) the explosion box (0,8) half 18x18 kind 3 / second kind 6 / mask 0x10200cf / second mask 0x8000000 / flags 0x211 / callback 0x1206370 (dumps) = hit_box_blast; lifetime 17 phases from the code (state 4 update 0x1082350 sets the delete request +0x52 when +0x53c reads 0; hit.md); normal box 8x8 at (0,8); size variants (+0x59 & 0x60, +0x536 bit 4) not used here; the rest (941 lines) not read
+0x1209b00	model, animation, hit callbacks	24976	48,49,136	ported	pure test on the animation id (no state)
+0x1209b90	model, animation, hit callbacks	1	136	ported	trivial getter: byte +0x99 bit 7
+0x1209ba0	model, animation, hit callbacks	35243	48,49,70,75,136	ported	read in full 2026-11-15 (hit2): counts down every int timer of the hit component +0x1f8..+0x2a8 when not zero; called at the start of the update from the unregister (0x1207fd0 for a Bob-omb, 0x136baf0 for an item). Readers in 0x11ff860: +0x1f8..+0x294 are per player index (partner +0x288 < 4: never here), +0x298 (second kinds 20..23 and kind-12 colliders: not met), +0x2a0 (player partners), +0x2a8 the same-place touch timer (chamber bob_t2a8, counted down at the start of ch_bob_update: right place)
+0x1218a70	model, animation, hit callbacks	105503	28,48,49,70,75,136	ported	trivial getter: this + 0x24
+0x121a030	model, animation, hit callbacks	213	28,136	ported	trivial getter: this + 0x28
+0x121bab0	model, animation, hit callbacks	210558	48,49,70,75,136	ported	trivial getter: this + 0x24
+0x123aca0	enemy base	0	-	partial	(acc17, read in full) reaction 4 with attack 10: helpers, the state's vtable +0xb0, main+0x1298b90(actor, 0) when the state is not 0 or 6, then the current state's hit (vtable +0x50). Ported for a Bob-omb in states 0, 12 and 16 (bob.h BOB_BUMP_S12 / _S16); +0x532 bit 3 taken as clear; reaction 7 (lit fuse) outside state 0 and every other reaction / attack not ported
+0x123bd20	enemy base	0	-	partial	(acc17, read in full) the reaction applier's entry for 4 / 7: nothing for a knocked-out or dead actor, then main+0x123aca0, then notices, score and sound (not modelled; presentation and the defeat notice). Only attack 10 on a Bob-omb is used by the model
+0x1284ad0	other	35199	48,49,70,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1284b70	other	34899	48,49,70,136	ported	pure: no stores and no calls (9 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1284bd0	other	27309	48,49,75,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1286ad0	enemy base	5932	48,49,75,136	ported	stack weight: needs +0x32c != 0 (always 0 here), so it returns at once
+0x1286c70	enemy base	5932	48,49,75,136	ported	a delegate call (member function pointer with an object): dispatch only
+0x128acc0	enemy base	35243	48,49,70,75,136	ported	bob.md "0x128acc0": the timers (+0x53c, +0xc38, +0xc3c in bob_step_pre; +0xbdc, +0x688, +0x68c, +0x5ec, +0xbe4, +0x694 are not kept: never read by a reachable branch), then 0x1290e30; other branches U
+0x128c350	enemy base	37	48,49	unread	
+0x128c650	enemy base	33078	48,49,70,75,136	ported	pure getter: the box for vtable +0x160 (callers: the hit pass)
+0x128c810	enemy base	154691	28,48,49,70,75,136	ported	returns actor+0x650 + 0x10 (the collision object's core); accessor, nothing to model
+0x128c920	enemy base	49	48	ported	spring hold (bob_ev_spring_hold; +0x688 = 30 not kept: read only by the water branch, U)
+0x128c950	enemy base	49	48	ported	enemy's spring launch (+0x1c8): vy = param table +0xd10 (+0xd30 with +0x520 bit 25); 4.6 for the coin (heap dump) item_coin_spring_launch
+0x128c9c0	enemy base	304	48	ported	vtable +0x1d0: +0x524 bit 19 (pure)
+0x128cae0	enemy base	1	136	ported	can it be thrown (vtable +0x1e8), re-read mach4: state 14, +0x524 bits 4/29, +0x528 bit 20, +0x521 bit 2, +0x52f bit 6, +0xc30, the state's +0x20; while +0xc38 > 0 refused when (side == 1 or 3 ? -1 : 1) * (+0x230 - +0x304) > 0, with +0x230 the place being resolved when called from a query (ch_side_launch) or the final place (hit phase); the +0x32c/+0x330 rider check (param 4) never applies here. hit.h hit_carrier_throw, chamber.h ch_side_launch
+0x128cd40	enemy base	223	48,49,136	ported	note-block hold (bob_note_hold)
+0x128cd80	enemy base	250	36,48,49,136	ported	thunk of 0x1290900 (bob_note_launch)
+0x128d260	enemy base	35243	48,49,70,75,136	ported	pure getter: the box for vtable +0x2c0
+0x128d330	enemy base	4	48,49,136	ported	the crush's death record (cause 13, kind profile +0x920 = 5) -> 0x128e8f0: crush.md
+0x128d480	enemy base	35243	48,49,70,75,136	ported	vtable +0x308: false in 3D World, false without +0x4f8, else (+0xcfd & 8) == 0
+0x128d4e0	enemy base	9	28	unread	
+0x128d720	enemy base	35243	48,49,70,75,136	ported	vtable +0x388: the model's animation query (pure)
+0x128d780	enemy base	35243	48,49,70,75,136	ported	vtable +0x390: state - 3 in {0,8,10,11,13} (states 3,11,13,14,16): true in state 16 here
+0x128d7b0	enemy base	25312	48,49,75,136	ported	vtable +0x3a0: same as 0x128d7c0
+0x128d7c0	enemy base	35243	48,49,70,75,136	ported	vtable +0x3a8: returns *(+0x3f0)+0x390 (a profile parameter, the y offset of the centre); accessor
+0x128d820	enemy base	24780	48,49,75,136	ported	vtable +0x3e8 'in water': (+0x528 & 0x6800) == 0x2000 and ...; +0x528 bit 13 is never set here, so false: the move's water branch is unreachable
+0x128df00	enemy base	13408	136	ported	vtable +0x470: false here (+0x52c bit 19 never)
+0x128e4e0	enemy base	9	28	unread	
+0x128e510	enemy base	35243	48,49,70,75,136	irrelevant	animation/sound parameter of the model; writes only the model's buffers
+0x128e550	enemy base	35243	48,49,70,75,136	ported	pure getter: slope class of the feet record (0 here)
+0x128e8f0	enemy base	4	48,49,136	ported	the death function: state 4 through 0x1296da0 (the model ends the Bob-omb there; the caller counts the death, crush.md / solid.md / hit.md); 0x128ea90, 0x128ebd0, 0x128ee30, 0x128ef80 are its score, sound and effect (P)
+0x128ea90	enemy base	5	48,49,136	irrelevant	death helper: +0x520 bits 25/26 path (never) and the model's sound (P)
+0x128ebd0	enemy base	2	136	irrelevant	death score / sound by cause (P)
+0x128ee30	enemy base	2	136	irrelevant	death effects and sound (P); +0xbdc timer
+0x128ef80	enemy base	2	136	irrelevant	death coin/score popup effect (P)
+0x128f0a0	enemy base	3	136	ported	drops the parachute: +0x520 bit 28 cleared, the model's calls (P) (bob_exit_state)
+0x128f500	enemy base	0	-	ported	(acc17, read in full) the hit request: the reaction from main+0x128f790; only with the attack's bit in +0x6a8 is the current state's handler asked (vtable +0x78); 8 / 9 no hit; 4 / 7 -> main+0x123bd20; 6 -> state 12; others -> the death main+0x128e8f0. bob.h bob_bump_hit / BOB_BUMP_S12 / _S16 (attack 10 only)
+0x1290900	enemy base	250	36,48,49,136	ported	note-block launch (+0x1f8): vy = param table +0xd80 (+0xda0 with +0x523 bit 1): 4.6 for the coin (item_coin_note_launch), 5.7 items/Bob-ombs; also +0xcfc |= 0x1000000 (acc7: Bob.fcfc, read by the parachute's hook; cleared by main+0x128b250 after the update)
+0x1290a30	enemy base	4	48,49,136	ported	death path (from 0x1296da0): the actor linked at +0x620; after the death (end of the Bob-omb in the model)
+0x1290e30	enemy base	35243	48,49,70,75,136	partial	the move: every branch listed in bob.md "0x1290e30" with R/U/P; R ones in bob_integrate/bob_step_pre/bob_collide; missing: the presentation tail only (P), and the head of the solid part's squash (solid.md); (acc11) the squash's attack: sideways (0x1292630) facing from vtable +0x158; up and down (0x1292688) facing from the x step x - +0x304, or one gameplay-generator draw when |x step| < 0.001 (chamber.h CH_SQUASH_DRAW, Bob-ombs and coins) (acc17) l. 92-264 read again: the position step (ground step + +0x320 + hit push + +0x324) runs in state 16 too, only the speed part is skipped (BOB_HELD_CARRY, ITEM_HELD_CARRY); not read: the attack-10 (block bump) handling in states other than 0 (seen: a Bob-omb in state 12 goes to state 0 / Down with the same values, dump runs/acc17d16_trace).
+0x12941e0	enemy base	43141	48,49,70,75,136	ported	bob_collide / item_collide (+0x660/+0x658, carried-speed start and decay; U branches in bob.md '0x12941e0'); clamps [-4, 4]; the stack bump's caller conditions (l. 225-378) incl. the head-owner test (acc9: no bump when the head record's owner's chosen feet record is on the bumper's shape; chamber.h ch_head_owner_on_me); the decay is vtable +0x340 (taken as 0.1)
+0x1294a80	enemy base	35243	48,49,70,75,136	ported	size, zone flag +0x520 bit 3/4, area-out check: nothing the model keeps changes (bob.md)
+0x1295280	enemy base	35243	48,49,70,75,136	partial	z (+0x238) from 0x12bf7b0 by the state class: the model keeps no z (2D tests); +0xcfc bit 11
+0x1295400	enemy base	35243	48,49,70,75,136	irrelevant	the model's matrix inputs (+0x5d8..+0x5ec, model +0x60/+0xa4); reads x, y, roll only
+0x1295640	enemy base	60555	48,49,70,75,136	irrelevant	water-splash condition (reads only; its callers write effect handles and +0xbe4)
+0x1295750	enemy base	95798	48,49,70,75,136	irrelevant	water-splash condition (reads only)
+0x12958c0	enemy base	35243	48,49,70,75,136	irrelevant	a matrix for the model link into a stack buffer; reads only
+0x1295ca0	enemy base	34943	48,49,70,136	irrelevant	the model's slope animation (vtable +0x268/+0x270 of the model); reads only
+0x1295f40	enemy base	21499	48,49,70	unread	
+0x1296290	enemy base	34709	48,49,70,75,136	ported	state 14 (carried by an object at +0xc50) only; state 14 never occurs: returns 0, the move proper runs
+0x12968b0	enemy base	47	28,48,49,136	ported	state 0 enter wrapper: the state object's enter with the change argument (bob_change_state); the +0x524 bit 4 branch U
+0x1296920	enemy base	17791	48,49,75,136	ported	state 0 update dispatch: +0x440 object's +0x30 (bob_step_pre)
+0x1296940	enemy base	12	28,48,49,136	ported	state 0 exit dispatch (bob_exit_state)
+0x1296a80	enemy base	1449	136	ported	state 2 update dispatch: +0x450 object's +0x30 (bob_step_pre)
+0x1296aa0	enemy base	3	136	ported	state 2 exit dispatch (bob_exit_state)
+0x1296da0	enemy base	4	48,49,136	ported	state change wrapper: after the enter, with +0x524 bit 4 (state 4's enter): +0x658 &= 0x580000000 (a dead held Bob-omb as its claw sees it: chamber.h ch_view)
+0x1297190	enemy base	32	48,49,136	ported	state 4 (dead) update dispatch: after the death the model stops the Bob-omb (the caller counts the death)
+0x1298000	enemy base	6037	48,49,75,136	ported	state 12 update dispatch: +0x4a0 object's +0x30 (bob_step_pre)
+0x1298020	enemy base	37	28,48,49,136	ported	state 12 exit dispatch (bob_exit_state)
+0x12986f0	enemy base	7898	49,70	unread	
+0x1298940	enemy base	9	28	unread	
+0x12989b0	enemy base	2036	48,49,136	ported	state 16 update dispatch: +0x4c0 object's +0x30 (bob_step_pre)
+0x12989d0	enemy base	8	28,49,136	ported	state 16 exit dispatch, +0xcfc bit 10 cleared (not kept) (bob_exit_state)
+0x1298b90	enemy base	47	28,48,49,136	ported	the change to the normal state: 2 if +0x520 bit 28, 6 if +0x470 (null for the Bob-omb), 0x12 / 1 / 0x11 under flags never set, else 0 (bob_change_state(.., 0))
+0x1298db0	enemy base	60	28,48,49,136	ported	sub-state node thunk (enter): dispatch only
+0x1298de0	enemy base	35243	48,49,70,75,136	ported	member-function-pointer call (a sub-state node's enter/update/exit thunk): dispatch only
+0x1298e10	enemy base	60	28,48,49,136	ported	sub-state node thunk (exit): dispatch only
+0x129b6a0	enemy base	35199	48,49,70,75,136	ported	the actor linked at +0x548 (none): pure lookup
+0x12a55d0	enemy base	13414	48,49,136	ported	isKindOf of two enemy classes: pure
+0x12a6dc0	enemy base	2	136	irrelevant	sound (0x666da0 / 0x666af0) called from the death effects 0x128ee30
+0x12a9180	other	109283	48,49,70,75,136	ported	low-gravity / water-physics test of the area (underwater theme, or night sky / airship): false here (bob.md "0x1290e30" 6.6)
+0x12b9c00	other	5348	28	unread	
+0x12ba2a0	other	5348	28	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x12ba300	other	5348	28	unread	
+0x12bab10	other	5348	28	unread	
+0x12bad50	other	32088	28	unread	
+0x12baef0	other	32088	28	unread	
+0x12bf7b0	other	35243	48,49,70,75,136	partial	the actor's z (+0x238) for its layer (called by 0x1295280); the model keeps no z (2D tests)
+0x13052f0	other	5	136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1305310	other	5	136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x130e880	other	5	136	unread	
+0x130ecf0	other	5	136	unread	
+0x131ee90	other	2	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x131f240	other	2	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x131f270	other	2	136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x131f2d0	other	2	136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x131f8b0	other	2	136	unread	
+0x131fa40	other	2	136	unread	
+0x131fa48	other	2	136	unread	
+0x131fa58	other	2	136	unread	
+0x1359c00	other	1	49	unread	
+0x135abc0	item base	13601	48,49	ported	item vtable +0x348 (springs, P-switches): +0x6e8 object's +0x20 (0x1380320: mode 0) or colobj byte +0x1034 == 0x24; gates the head bump in 0x12941e0 (chamber.h CH_BUMP_348; +0x1034 taken as the feet shape kind, writer not read)
+0x135b570	item base	3	28	ported	tail call vtable +0x658
+0x135b640	item base	23626	28,48,75	ported	trivial: game mode == 4 (never here; callers' notes assume mode != 4)
+0x135b6b0	item base	5354	48,49	ported	trivial: returns 0
+0x135b6f0	item base	5268	70	ported	trivial: returns 0 (carrier)
+0x135b770	item base	21493	48,49,70	ported	trivial: returns 0 (item vtable default; callers take 0)
+0x135b790	item base	8100	48	ported	trivial: returns 0 (spring vtable slot; callers take 0)
+0x135b7a0	item base	3	28	irrelevant	empty function (return;), read 2026-11-16
+0x135c220	item base	10112	49	ported	trivial: returns a pointer to a constant table main+0x233a3ec
+0x135c4c0	item base	2	48,49	unread	
+0x135c650	item base	146631	28,36,48,49,70	ported	pure: RTTI kind test (is it an item / enemy class)
+0x135d8f0	item base	2927	48	partial	spring: a contact filter (record +0x188 rider; needs param bit 0 or a player rider with record +0x3b4 bit 1; not with own +0x524 bit 4; a float range test main+0x2318820..0x2318cf4); its caller not traced
+0x135da00	item base	16235	48,49	partial	item: if +0xd67 (a stuck flag): box test 0xd84260 (7.8 x 15.9), resets the +0x6e8 object (mode 0 via vtable +0x620, +0x70/+0x60/+0x58), clears d67. +0xd67 is 0 in every dumped item update (itemwB, 3 trials); its writer not read: not modelled
+0x135df60	item base	7543	48,49	ported	item.h item_box_off: P-switch box off (mode 0 -> 1, +0xd29 = 4), tests vtable +0x620 (item.md)
+0x135e180	item base	12937	28,48,49,70	ported	item.h item_box_on: box on (mode 1 -> 0, +0xd29 = 4) (item.md)
+0x135e3a0	item base	13901	48,49,75	partial	item collision object flags each update: 0x1078ab0 first (not read), then +0x3c8/+0x3a4/+0x3b0 |= 0x100000 when +0xd68 != 0 and +0xd6c != 4, +0x3c8 |= 0x80000000 when +0xd20 == 1 (sensor attribute words; item.md's 0x86000000 / 0x6000000 are the result, taken from the dumps)
+0x135e490	item base	29701	48,49,70,75	partial	item collision object: sensor setup each update (table main+0x23cef60 by kind into colobj+0x1050; item.h item_sensors); not modelled: +0x524 bit 15 (table main+0x23cf0a4), bit 21 (size scale x2), +0x528 bit 2 (head y = lo - 1), +0x52c bit 7 (0x1079c30), +0x527 bits 0..2 (sensors switched off)
+0x135e770	item base	13901	48,49,75	ported	trivial: game mode != 4 (always true here)
+0x135e7a0	item base	13901	48,49,75	ported	tail call vtable +0x650 if an item
+0x135e840	item base	29401	48,49,70	ported	pure getter: owner's +0xd20 if it is an item, else -1
+0x135ece0	item base	300	75	irrelevant	copies a 0x24-byte block if +0x2c set (vtable +0x648 for the coin): an output of the caller, nothing kept by the model
+0x135eed0	item base	1731	75	irrelevant	isA: the coin is of classes 0x2853080, 0x2852768 (enemy), 0x2852280, 0x2852298
+0x135f740	item base	300	75	partial	coin update: enemy base via +0xd20 (+0x70: the shape object, presentation) then 0x128acc0; life +0x1218 300 -> delete request only while +0x121c (item.h item_coin_life; acc11: 0 while a claw holds it); blink +0x2b9/+0x1200/+0x1204 presentation; tail 0xdca230 effect only (presentation). The head (+0x121d and the box shape's frame mark +0xf90 bit 0 -> main+0x128ea90, 0x128f0a0, 0x13609f0) is the coin TAKEN by a player: the mark's bit 0 is set by main+0xe24990 case 5 only for a toucher with a player index: never here (acc12; acc11's note that the flip takes this path was wrong: the coins killed at the flip die in the enemy move's crush test, main+0xd853f0, chamber.h CH_COIN_FLIP)
+0x1360bb0	item base	300	75	ported	state class test: states 0,1,2,5,6,8,10,12,16,18 (and 17 with a counter) -> true; the coin is in 0 or 12: true
+0x1363260	item base	181	75	irrelevant	returns param+0x20 (the state object's sub-state machine)
+0x1368e70	item base	181	75	ported	generic sub-state machine execute (pending change, then the current sub-state's +8 update): the coin's state 0 has one sub-state (item_coin_s0_exec)
+0x1369b70	item base	181	75	ported	coin state-0 sub-state update: 0x13a23b0(actor,0,1,&cnt) then on the first ground update (cnt 1) one gameplay-RNG draw: spd = +-(0.35 + 0.31 f), sign by +0x26c (item.h item_coin_s0_exec); checked coin_check
+0x136a1a0	item base	181	75	irrelevant	pointer-to-member trampoline (calls the state object's update)
+0x136a200	item base	300	75	irrelevant	returns 5 (6 for profile 0x4e, table for 0x4b..0x4d): a kind code for presentation/collection
+0x136baf0	item base	21803	48,49,70,75	ported	item hit component vtable +0: unregister colliders +0x18, +0x480 and the claw sensor (read 2026-11-16; hit.h hit_pair_key: list order = update order)
+0x136bc50	item base	21803	48,49,70,75	partial	item hit component vtable +8: register (pending list, appended in update order: ported in hit_pair_key); box sizes from table 0x2bef420 by kind; the claw sensor's conditions are read (item.md 'What an item is') but the model uses the checker's rule (not held, state not 4/16, not first frame)
+0x136c5b0	item base	12924	48,49,75	ported	pure test on the animation id (no state)
+0x136dc70	item base	2	48,49	unread	
+0x136e5e0	item base	5	28	ported	(acc8) the state-16 object's slot +0x28 = the state's ENTER (state 0's +0x28 is 0x1372790, +0x40 its exit 0x1372bc0), P-switch override: with the version level (*(main+0x2a692f8)+0x28) >= 3 and the actor a P-switch, box on (main+0x135e180, nothing while +0xd29 > 0), then the base enter 0x10553d0. item.h item_ev_claw_take; the exit no longer calls box on (it was read as the exit before)
+0x136e6a0	item base	4	28,49	ported	(acc8) the state-16 object's slot +0x40 = the state's EXIT, P-switch override: 0x10554c0 (the base exit) and the P-switch's vtable +0x5c0 = 0x13e91f0. No box change (item.h item_exit_state)
+0x136e740	item base	1	49	unread	
+0x136ef10	item base	7898	49,70	partial	P-switch box switch wrapper: +0x533 bit 3 clear -> box on (mode 1 -> 0, d29 = 4, object +0x70/+0x58), set -> box off; same code as 0x135e180 / 0x135df60. item.h decides on/off from the ground flags in item_s0_exec (exact on every dump); the writer of +0x533 bit 3 is not traced
+0x136fd90	item base	9	28,48,49	ported	pure test: global level count < 1 (false here)
+0x136fdb0	item base	869	48,49	ported	item.h item_bound_exec: SideBound update = Bob-omb 0x1052380 + box off (item.md State 12)
+0x1372790	item base	12	28,48,49	unread	
+0x1372b10	item base	11756	48,49	ported	state 0 helper: turns the drawing angle +0x264 back to 0 by 0xe38e390 a step while +0x90, then runs the sub-state machine (item_s0_exec); +0x264 is not used by any modelled rule here
+0x1372b80	item base	11763	48,49	partial	state 0 helper: +0x91 = 0 if it just left a ground of kind bits 2/3, else +0xcff bit 0; the reader of +0x91 not traced (0 in the dumps' paths)
+0x1372bc0	item base	6	28,48,49	unread	
+0x1372c90	item base	11763	48,49	ported	trivial: returns this + 0x20 (sub-state machine of state object)
+0x1372cb0	item base	12	28,48,49	ported	item.h item_change_state(0): state 0 sub-state 1 enter (gravity, speeds, vy 0) (item.md)
+0x1372e70	item base	11756	48,49	ported	item.h item_s0_exec: state 0 sub-state 1 update (push add, ground stop, wall turn, box mode) (item.md State 0)
+0x13731a0	item base	6	28,48,49	ported	state 0 sub-state 1 exit: +0x524 &= ~0x200 (item.md state 0)
+0x13753a0	item base	12	28,48,49	unread	
+0x1375490	item base	18	28,48,49	unread	
+0x13754c0	item base	11756	48,49	ported	member-function-pointer thunk (sub-state dispatch)
+0x13754f0	item base	18	28,48,49	unread	
+0x137f800	item base	21503	48,49,70	partial	the item's +0x6e8 object update: 0x107b670, then 0x107b870 or 0x107b990 by flags +0x120 bit 0, its shapes' rider lists handed over / cleared (0xe26430, 0xe265e0, vtable +0x70/+0x30), 0x137fae0; the shapes as item.md 'The shapes an item presents' (from the dumps); not read in full
+0x137fae0	item base	21499	48,49,70	partial	the +0x6e8 object's shape bookkeeping each update: unlinks its shapes' contact records from their lists (0x262e20) and queues them (0xe26230); the shapes' registration is modelled from the dumps (item.md / solid.md); not read in full
+0x137fc50	item base	5991	48,49,70	ported	pure test: other's +0x2b8 != 4 and profile id != 0x58 (true for every chamber actor)
+0x137ff00	item base	10	28,48	ported	+0x14c |= 0xc on its object
+0x137ffa0	item base	2	136	ported	carrier side shape's wall callback (+0x388), read 2026-11-15 mach4 (decomp): owner a map object, the bg-check's actor not a carrier (profile 70); sensor side through main+0x2320460 {1,0,3,2}; calls 0x13db8f0. chamber.h ch_side_launch (needs Bob.stouch / SolidHit.stouch: Wanted)
+0x1380090	blocks	8537	28,48,49	unread	
+0x13801d0	blocks	5268	70	unread	
+0x1380320	blocks	18811	48,49,70	ported	pure test: +0x148 == 0 (object mode 0: the P-switch box registered rule, item.md)
+0x1380340	blocks	26736	48,70	ported	trivial: returns 0
+0x1380600	blocks	98	28,49	unread	
+0x1380650	blocks	96	28,49	unread	
+0x1380a70	blocks	16262	49	ported	trivial: returns 1
+0x1385b40	blocks	356	48,49,136	ported	block actor construction (one per bounce actor made: 356 = BobBlocks t0/maker)
+0x1385f00	blocks	356	48,49,136	partial	block actor create (acc14, checked in the dumps): the class B box (-8, 0) .. (8, 16) about the position, owner the block, feet callback 0x138ceb0, registered at once (the model lists it from age 1: at age 0 it is at rest and the floor polyline keeps every record it shares); not modelled: the rail / wing line, contents
+0x1387980	blocks	6305	36	partial	block actor update: the state machines (+0x470, +0x4e8), then y = base + motion offset +0x4cc (bob_bounce_y) and the box re-placed there (acc14: chamber.h lists it as a SolidBox, solid.h SOLID_NOTE_BOX: slot 3, 0x0810001b, now = y .. y + 16, before = last frame's; checked in 07bf880900's dumps; the box's own rider carry (its slot 7) is taken as the riders' ride step, as for every box)
+0x13884a0	blocks	7276	48,49,136	ported	trivial getter: +0x428
+0x1388e20	blocks	342	36	ported	writes the block's tile back into the grid (Wait's enter at age 17): acc14 BobBlocks.out cleared, the static note box (0x0810001b) tested again (SolidTiles.nout); while the actor is out the tile is out (the touch effect's emptyTile)
+0x1389180	blocks	356	48,49,136	partial	the colliders' kind word by block kind: 0x0810001b for the note block (dumped, acc14 SOLID_NOTE_BOX); other kinds not here
+0x1389660	blocks	6661	36,48,49,136	partial	the block actor's grid occupancy bits and shape place; the model gives the shape's top from bob_bounce_y and keeps no grid bits
+0x1389880	blocks	5	136	irrelevant	block effect; returns at once for types 4 and 0x56 (note blocks)
+0x138a2b0	blocks	693	36,48,49,136	ported	Wait enter: restores the tile (0x1388e20: BobBlocks.out cleared, acc14) and deletes the note block's actor when set off from Wait
+0x138a360	blocks	346	36	ported	Wait update: fresh -> BoundDown (a = 1, no pass); back from state 5 -> deleted the next update (bob_blocks_frame)
+0x138a420	blocks	346	36	irrelevant	empty function (return;), read 2026-11-16
+0x138a5f0	blocks	379	36,48,49,136	ported	BoundDown enter: the motion's start via 0x138f990(.., 3), shape +0x268 bit 13, effect (P)
+0x138a6a0	blocks	4928	36	ported	BoundDown update: motion 0x138f6d0, pass, state 5 when the motion ends; first update after state 5 only a pass (bob_blocks_frame)
+0x138a770	blocks	375	36	partial	note-block bounce: calls 0x138e250, clears shape +0x268 bit 13; bounce actor not ported as such
+0x138a7a0	blocks	5	136	ported	(acc10) Break's enter: effect and the area hit request (presentation / player only: player -1 here), contents (none), +0x4b8 = 4 frames, collider +0x270 |= 0x10; a block spawned by a hit writes no tile again. chamber.h ch_brk_* (four frames of touches, then the delete)
+0x138b550	blocks	375	36	ported	OnpuBoundDelay enter: timer 3
+0x138b570	blocks	1031	36	ported	OnpuBoundDelay update: timer, pass, Wait at 0 (bob_blocks_frame a = 15..17)
+0x138b5d0	blocks	375	36,48,49,136	ported	OnpuBoundDelay exit: a pass when set off again, then the component cleared (bob_block_touch_at, bob_block_process); (acc10) the pass's let-go / launch of riders other than the toucher are applied at once (BobBlocks.xrel / xlaunch, chamber.h ch_block_events; 08c1248128)
+0x138bca0	blocks	366	48,49,136	irrelevant	empty function (return;), read 2026-11-16
+0x138bcb0	blocks	6305	36	ported	block actor pre-update: x, y back to the base (+0x540/+0x544) before the offset is added (bob_bounce_y)
+0x138bd20	blocks	5	136	irrelevant	empty function (return;), read 2026-11-16
+0x138ceb0	blocks	226	48,49,136	partial	the block's contact handler (case 0x10, a feet touch from above): routes to 0x138d6b0 (set off) and 0x1396470 (register, hold); acc14: also for a feet record chosen on the block's own box while the actor is out (bob.h bob_note_box_touch); a box hit not chosen is the old 'reached the bounce top' rule
+0x138cec0	blocks	249	48,49,136	partial	(acc10) the block's touch: gone block: nothing; a feet touch needs actor +0x234 - block +0x234 >= 6 (version level 5); while the bound mode +0x4bc != -1 the bump attack (foot: mode 2; head: mode 3 and +0x3af bit 0; walls: +0x398 bit 0 and not +0x397/+0x3a3 bit 4), sensor +0x398 bit 2 and spawn +0x55 bit 1 refuse; then nothing in Break; note-block case 16 as before (bob_block_touch_at); other collider types not here
+0x138d6b0	blocks	237	48,49,136	ported	the touch that sets the bounce actor off (BoundDown at once, after OnpuBoundDelay's exit pass) = bob_block_touch_at's set-off; for a spawned block it stores 3 in the box's slot +0x2e4 (acc14: SOLID_NOTE_BOX slot 3, dumped)
+0x138dc50	blocks	3	48,49	ported	(acc10) the bump attack: not for a gone actor, +0x2a0, or +0x2bc running; EnemyUber combo/score (presentation); +0x2c0 side of the block, +0x2bc = 8, +0x2cc, +0x2c4 = side. chamber.h ch_brk_touch -> item t2bc 8; a Bob-omb or coin: CH_GU_BUMP
+0x138deb0	blocks	9	136	unread	
+0x138dec0	blocks	14	48	unread	
+0x138ded0	blocks	5	136	unread	
+0x138e250	blocks	375	36	ported	BoundDown exit body (via 0x138a770): note blocks (types 4, 0x56) skip the type change; motion speed and offset back to 0
+0x138f6d0	blocks	4895	36	ported	the bounce motion: bob_bounce_y (speed -4.3 towards 4.3 by 0.64; y = 1328 + offset); scale effects for other types (P)
+0x138f990	blocks	379	36,48,49,136	ported	the motion's start for a direction (BoundDown: -4.3 towards 4.3 by 0.64): bob_bounce_y
+0x138fef0	blocks	1818	36,48,49,136	ported	sub-state node thunk (enter): dispatch only
+0x138ff20	blocks	12610	36	ported	member-function-pointer thunk (bounce actor machine dispatch)
+0x138ff50	blocks	1101	36,48,49,136	ported	sub-state node thunk (exit): dispatch only
+0x13947a0	blocks	3	48,49	unread	
+0x1394c70	blocks	351	48,49,136	ported	construction of the bounce actor's components (as 0x1385b40)
+0x13951c0	blocks	351	48,49,136	ported	construction of the rider component (lists cleared: BobBlocks)
+0x1395510	blocks	6305	36	ported	the bounce actor's execute: the shape follow-up for states 1/2 (P/no effect here), then 0x1387980 (which moves the block's box: acc14 SOLID_NOTE_BOX)
+0x13955b0	blocks	351	48,49,136	ported	trivial: returns 1
+0x13955d0	blocks	5992	36,48,49,136	ported	the rider pass = bob_block_process (bob.md "The note-block bounce actor")
+0x1396250	blocks	250	36,48,49,136	irrelevant	the note block's sound by rider (0x666af0)
+0x1396470	blocks	223	48,49,136	ported	the rider touch: done list, append to current, hold unless in previous = bob_block_touch_at
+0x1396940	blocks	5	136	irrelevant	allocates a block-hit object (0x5b0) at creation; entered 5 times
+0x13a23b0	other	181	75	ported	coin bounce: on ground cnt>2 -> spd = +0x11e0, else cnt++, vy = table 0x2320700[cnt] (2, 1, 0) unless +0x658&0x40c, spd *= 0.5; ceiling vy -2; wall: spd, +0x11e0 negated; +0x52a bit 3: zero, cnt 3; style-3 branch only moves an effect (item_coin_s0_exec)
+0x13b1920	spring	5	49,75	unread	
+0x13b23d0	spring	5	49,75	unread	
+0x13b7a90	spring	48	48	ported	spring press machine: phase/press +0x16a4.. = 0 (item_spring_press back to idle)
+0x13b7aa0	spring	7478	48	ported	spring press trigger (+0x58 side): unless +0x52e bit 4: with a player bit +0x16cd (none here) or +0x16cc, or the rider count +0x16d0 > 0, the press machine +0x17d8 goes to state 2 (item_spring_press idle -> pressed); the player bits are absent here
+0x13b7b30	spring	48	48	irrelevant	empty function (return;), read 2026-11-16
+0x13b7b40	spring	48	48	unread	
+0x13b7c20	spring	624	48	ported	item.h item_spring_press: the pressed state of the press machine (item.md step 5)
+0x13b7e40	spring	48	48	ported	+0xd66 = 0 (spring state hook)
+0x13b7e50	spring	96	48	unread	
+0x13b7e80	spring	8102	48	ported	member-function-pointer thunk (spring press machine dispatch, item_spring_press)
+0x13b7eb0	spring	96	48	unread	
+0x13b80d0	spring	8102	48	ported	game mode 4 only (editor): nothing here
+0x13b8160	spring	68858	28,36,48,49,70,75,136	ported	pure: RTTI kind test incl. class 0x2869eb8 (the +0x17ac shape-type exception, hit.md)
+0x13b8430	spring	8102	48	partial	spring update (item.md 'The spring's own mechanism'): push, timers, rider search, press, top segment, base update, throw ported; acc5: the push's x clamp is [-4, 4]; the end (l. 570-610, acc9): +0x17ac from +0x658 at that moment, kept as ChItem.a17ac; missing: the let-go without a throw (+0x6e8 mode 2 / +0x530 bit 0 / +0x31c)
+0x13b9140	spring	8102	48	ported	pure test: spring press machine state +0x17e0 == 2 (item.md step 4, +0x520 bit 0)
+0x13b9250	spring	7399	28,48	ported	spring vtable +0x620: tail call +0x5f0 (game mode 4 only path never taken: a spring never switches, item.md)
+0x13b97b0	spring	13400	48	ported	trivial: returns spring+0x17b0 (its push vector, vtable +0x6b8; item_spring_push / item_s0_exec)
+0x13b97e0	spring	570	48,49,75,136	ported	spring top's owner callback: only for a player rider (type 1: +0x16cc = 1 ...); nothing for the chamber's actors
+0x13b9a50	spring	8102	48	ported	spring rider scan (read again 2026-11-15 mach2): items/coins kind 5 = enemy refusals; list full (>19): nothing; listed: hold again only kind 5; riders = the top's feet list (linked movers, item_feet_link): ch_spring_search; contact +8 test and 0xd83ac0 (false here) not modelled
+0x13d6f90	carrier	60080	28,36,48,49,70,75	ported	pure: RTTI kind test
+0x13d7210	carrier	7909	28,49	ported	pure test: +0x16d0 < 2 (vtable +0x620 for the box switch, item.md)
+0x13d7220	carrier	448	49	ported	trivial: returns (0,0): the P-switch's push vector, vtable +0x6b8 (item.md state 0: the P-switch adds nothing)
+0x13d7230	carrier	5501	49	ported	pure test: +0x16d0 != 1
+0x13d7240	carrier	2	49	irrelevant	(acc8) P-switch vtable +0x658: plays the 'wait' / 'Offwait' animation (model layer only)
+0x13d7300	carrier	1	49	irrelevant	sets a global flag +0x29 (sound/effect manager), returns 1
+0x13d73c0	carrier	5348	28	ported	claw track rider: speed 0.75 / 1.5 (claw.md track follower)
+0x13da0f0	carrier	48	70	irrelevant	empty function (return;), read 2026-11-16
+0x13da100	carrier	4788	70	irrelevant	empty function (return;), read 2026-11-16
+0x13da1b0	carrier	480	70	partial	carrier machine +0x1748: change to state 1 (enter via its table), after a check of an animation object (+0x10 -> +0x38); the carrier's states do not move it here (its place is the track follower, exact): states not read
+0x13da2a0	carrier	48	70	irrelevant	empty function (return;), read 2026-11-16
+0x13da2b0	carrier	48	70	ported	member-function-pointer thunk (the carrier machine +0x1748 dispatch)
+0x13da2e0	carrier	5268	70	ported	member-function-pointer thunk (the carrier machine +0x1748 dispatch)
+0x13da310	carrier	48	70	ported	member-function-pointer thunk (the carrier machine +0x1748 dispatch)
+0x13da340	carrier	23930	48,49,70,136	ported	pure: RTTI kind test
+0x13da5d0	carrier	5268	70	partial	carrier update: read in part: the list countdown after its base update (hit_slots_step) and the place from the track rider (claw.h carrier_step, exact on every dump); not read: the speed +0x16a8 moved toward +0x16b0 (step from main+0x2318b04) while standing on another actor's shape (+0x658 bit 6), the rest of its 310 lines
+0x13daaf0	carrier	5268	70	ported	pure test: carrier machine +0x1750 == 2
+0x13db390	carrier	2435	48,49,136	ported	carrier top's owner callback, read in full: for a contact of a spring/carrier (+0x40 id 0x30/0x46) with +0x2b8 != 1: its handle's slot timer = 10, else the first empty slot (lowest index) takes it, all full: nothing (hit_slots_touch). Called for every feet-cast hit on the top outside the first vertical pass, chosen or not (mach4: SolidHit.ftop, CH_LIST_TOUCH; settles the 2 hit_check list misses' kind, 0400000482 at 4,066)
+0x13db8f0	carrier	2	136	ported	carrier launch from inside the actor's query, read mach4: +0x2e4 != 0 or +0x358->+8 == 0: nothing; vtable +0x1e8 (0x128cae0) with the side; +0x16c0 (stood on) and the recent list; +0x2e4 = 2, +0x2e8, vtable +0x1e0(side); then the carrier's speed / machine to Start (not modelled, as for the hit-phase throw). chamber.h ch_side_launch (Bob-ombs; items never: their sensors refuse the side shapes)
+0x13e7550	claw, P-switch	5659	28,48,49,136	ported	pure: RTTI kind test
+0x13e7b10	claw, P-switch	5348	28	ported	claw update vtable +0x48 (claw.h claw_update; claw.md); liquid branch absent here
+0x13e8690	claw, P-switch	5348	28	ported	claw: if holding, held actor's carry component +0x10 (put at hand + comp+0x20; claw.md step 9 / pass 2 step 4)
+0x13e87c0	claw, P-switch	5348	28	ported	claw take (claw.h; claw.md step 5); acc5: with the version level >= 1 it calls the component's vtable +0 (main+0x10be860, the whole 'can it be taken' incl. the line of sight) again; chamber.h CH_SWITCH_TAKE_LOS: on 4,931 the coin tiles block it; acc17 CLAW_TAKE_STATE: that second call's state test (main+0x10bf3c0: not 4, not 0x10) is applied at the take too (a candidate knocked out in the hit phase that set it is not taken, +0x5f8 = 0)
+0x13e8bf0	claw, P-switch	5348	28	ported	claw: only for a held player (kind test 0x2a62128): pad input nudges the swing; nothing for items/Bob-ombs (read in full)
+0x13e8df0	claw, P-switch	3	49	unread	
+0x13e8e20	claw, P-switch	8133	49	ported	member-function-pointer thunk (state machine dispatch)
+0x13e8e50	claw, P-switch	3	49	unread	
+0x13e9040	claw, P-switch	8133	49	partial	P-switch update: +0xd29 countdown and the base update ported (item.h); +0xd24..d28, +0xd60 counted down (all 0 in the dumps, writers not read; +0xd25 is read by the bounce test: the model takes 0); 0x135da00 first; its machine +0x16c8 run (0x8b9490), +0xd61, +0x16b8, +0x16ba cleared
+0x13e91f0	claw, P-switch	2	49	irrelevant	(acc8) P-switch vtable +0x5c0: with version level >= 1 and +0x16d0 == 1 tail-calls +0x658 = 0x13d7240 (animation 'wait' / 'Offwait')
+0x13e9570	claw, P-switch	1	49	unread	
+0x13e9680	claw, P-switch	8125	49	partial	P-switch: when +0x16b8 (pressed) is set, its machine +0x16c8 goes to state 2 (the press / fire). Only the track P-switch fires, at 4930 (end of the window); who sets +0x16b8 is not read
+0x13e96a0	claw, P-switch	1	49	irrelevant	empty function (return;), read 2026-11-16
+0x13e96b0	claw, P-switch	1	49	unread	
+0x13e9770	claw, P-switch	2	49	unread	
+0x13e98b0	claw, P-switch	1	49	irrelevant	empty function (return;), read 2026-11-16
+0x13e98c0	claw, P-switch	1	49	unread	
+0x13e99a0	claw, P-switch	4	49	unread	
+0x13e9c20	claw, P-switch	1	49	irrelevant	empty function (return;), read 2026-11-16
+0x13e9c30	claw, P-switch	1	49	partial	P-switch: +0x16bc = 2, +0x524 |= 0x80 on another actor's ground (game mode check); called once at its fire (4930): out of the modelled window
+0x13e9c70	claw, P-switch	2	49	unread	
+0x13e9cd0	claw, P-switch	2927	48	partial	P-switch top's owner callback, read to the end (item.md 'The P-switch press'): press (+0x16b8 = 1, contact +0x2b8 |= 0x80, machine -> 2 at +0x58) needs +0x264 == 0, machine +0x16d0 == 1, +0x16b8 == 0, main+0x135d8f0 false, and then a player rider (type 1, +0xd27 == 0) or a rider whose collision core +0x3b8 has bit 21 (+0x3ba bit 5). No chamber actor has bit 21 (dumps: items 0x6000000 / 0x86000000, Bob-ombs 0 / 0x6000000; the only writers 0x13b501c.. belong to an object with a core at +0xa38 that the chamber's actors never enter): a dropped P-switch cannot be pressed here. Not ported: the rider list +0xd30 (max +0xd34) it keeps (reader not found)
+0x13ea660	claw, P-switch	23	48,75	unread	
+0x142c920	other	34943	48,49,70,136	irrelevant	model matrix/skeleton update of a model object (its +0x30/+0x38 objects, writes +0x280 of a model sub-object); called from the model managers 0xdc93fc / 0xdc9648 / 0xdd1dc8
+0x142cff0	other	34943	48,49,70,136	irrelevant	model animation controller (calls 0x639650)
+0x142f6d0	other	45479	48,49,70,136	irrelevant	model animation controller (calls 0x63a540 / 0x639650 / 0x3f1020)
+0x142f770	other	125	28,48,49,136	unread	
+0x142fa70	other	484	49,70	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x142fb00	other	76	70,136	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x142fb20	other	28	136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x142fb40	other	192	48,70	ported	pure: no stores and no calls (10 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x142fb60	other	58	136	ported	pure: no stores and no calls (7 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x142fbd0	other	9	28	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x142fc60	other	432	70	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1430330	other	13440	136	irrelevant	model animation controller (calls 0x63a540, 0x3f1020)
+0x1437f90	other	356	48,49,136	unread	
+0x14902a0	other	353	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x14902b0	other	353	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x14902d0	other	351	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x14902e0	other	351	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1537c40	other	15	28,49,136	unread	
+0x1689dd0	other	2	136	unread	
+0x168a0e0	other	2	136	unread	
+0x168a670	other	2934	28,36,48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x168a680	other	10	28,36,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x168a690	other	42	28,36,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x168a6a0	other	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x168ace0	other	8	28,36,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x168af30	other	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x17a1720	other	27144	48,49,70,75,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x17af0c0	other	328	28,36,48,49,136	unread	
+0x17af670	other	4	28,36,136	unread	
+0x17afc70	other	4	28,36,136	unread	
+0x17b04a0	other	326	28,36,48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x17b3a70	other	340	28,36,48,49,136	unread	
+0x17b73b0	other	351	48,49,136	unread	
+0x1c9e940	other	2	48,49	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1c9f5f0	other	32089	28	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1c9f600	other	74872	28	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1ca03f0	sead math	5348	28	unread	
+0x1ca1230	sead math	24	28,36,136	unread	
+0x1ca1250	sead math	24	28,36,136	unread	
+0x1ca1e90	sead math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1ca2190	sead math	351	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x1ca2290	sead math	351	48,49,136	unread	
+0x1ca24f0	sead math	356	48,49,136	ported	pure: no stores and no calls (8 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1ca2510	sead math	351	48,49,136	unread	
+0x1ca2810	sead math	351	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1ca2c40	sead math	351	48,49,136	unread	
+0x1ca7bc0	sead math	353	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cab950	sead math	351	48,49,136	unread	
+0x1cabe90	sead math	351	48,49,136	unread	
+0x1cabf60	sead math	351	48,49,136	ported	member-function-pointer dispatch (thunk): its effect is the target's (triage)
+0x1cabff0	sead math	351	48,49,136	unread	
+0x1cac080	sead math	351	48,49,136	unread	
+0x1cac200	sead math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cac450	sead math	1053	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cac680	sead math	702	48,49,136	unread	
+0x1cb1c60	sead math	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb4470	sead math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb4790	sead math	8	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1cb47b0	sead math	8	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1cb47c0	sead math	4	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb4820	sead math	4	48,49,136	unread	
+0x1cb48c0	sead math	8	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1cb4a50	sead math	4	48,49,136	irrelevant	empty function (return only; triage 2026-11-14 night, simwork/enemy/triage.py)
+0x1cb4aa0	sead math	4	48,49,136	ported	pure: no stores and no calls (4 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb4ff0	sead math	4	48,49,136	unread	
+0x1cb5720	sead math	6	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb5850	sead math	4	28,36,136	unread	
+0x1cb5c60	sead math	4	28,36,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb6050	sead math	351	48,49,136	unread	
+0x1cb6490	sead math	351	48,49,136	ported	its own code stores nothing (pseudo-C has no store through a pointer): a read, test or computation whose result is used by its caller; its callees are inventoried on their own (triage)
+0x1cb74e0	sead math	2132	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7500	sead math	1957	28,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7530	sead math	7	49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7540	sead math	7	49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7560	sead math	18096	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7570	sead math	65	28,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb76e0	sead math	173	28,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb76f0	sead math	712	48,49,136	ported	import stub (PLT) into the sdk; no game state (712 = constructions)
+0x1cb7780	sead math	38401	28,36,48,49,136	ported	import stub (PLT) into the sdk: the mutex lock 0x4326aa0; no game state
+0x1cb7790	sead math	38401	28,36,48,49,136	ported	import stub (PLT, main+0x1cb7xxx) into the sdk: the mutex unlock pair of 0x4326b80 (same counts); no game state
+0x1cb78a0	sead math	1024952	28,36,48,49,75,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb78e0	sead math	104	48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb7be0	sead math	582	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cb8280	sead math	355	28,36,48,49,136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cba1f0	sead math	4	136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cba200	sead math	4	136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cba220	sead math	4	136	unread	
+0x1cba290	sead math	2	136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cba2a0	sead math	2	136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x1cba2c0	sead math	4	136	ported	pure: no stores and no calls (5 lines of pseudo-C), a getter / compare / arithmetic; its effect is inside the ported caller (triage)
+0x417fd30	other	6	136	unread	
+0x42428a0	other	2	136	unread	
+0x424c670	other	2	136	unread	
+0x424d1c0	other	4	136	unread	
+0x424d350	other	2	136	unread	
+0x424d550	other	4	136	unread	
+0x424d5b0	other	4	136	unread	
+0x424d7f0	other	2	136	unread	
+0x424d960	other	2	136	unread	
+0x424de20	other	4	136	unread	
+0x4324470	other	7	49,136	unread	
+0x4326a40	other	712	48,49,136	ported	sdk mutex initialisation (construction)
+0x4326aa0	other	38445	28,36,48,49,136	ported	sdk recursive mutex lock (thread id from tpidrro): no game state
+0x4326b80	other	38445	28,36,48,49,136	ported	sdk mutex unlock: no game state
+0x4327f80	other	18096	48,49,136	ported	sdk helper called with the locks (12 lines, no game state)
+0x432f190	other	7	49,136	unread	
+0x432f760	other	712	48,49,136	ported	sdk lock wrapper (construction)
+0x432f780	other	37731	28,36,48,49,136	ported	sdk lock wrapper: no game state
+0x432f870	other	37731	28,36,48,49,136	ported	sdk lock wrapper (calls the lock internals): no game state
+0x437eb44	other	7	49,136	unread	
+0x439d8d0	other	355	28,36,48,49,136	unread	
+0x439e760	other	355	28,36,48,49,136	unread	
+0x439e7d0	other	4349	28,36,48,49,136	unread	
+0x449e7e0	other	14	49,136	unread	
+0x449e800	other	14	49,136	unread	
+0x449e830	other	7	49,136	unread	
+0x449f1a0	other	7	49,136	unread	
+0x449f250	other	14	49,136	unread	
+0x449f260	other	14	49,136	unread	
+0x44b47e8	other	7	49,136	unread	
+0x44b48a0	other	7	49,136	unread	
+0x44b8c80	other	65	28,136	unread	
+0x44b8d80	other	1024952	28,36,48,49,75,136	ported	sdk strcmp (string compares in isKindOf by name, 0x12a9180): pure
+0x44b8e80	other	582	28,36,48,49,136	unread	
+0x44cb770	other	6306	28,36,48,49,136	unread	
+0x44f7a70	other	2236	48,49,136	unread	
+0x44f7c38	other	104	48,49,136	unread	
+0x44f8310	other	173	28,48,49,136	unread	
+0x44f8540	other	104	48,49,136	unread	
+0x450f720	other	44	49,136	unread	
+0x450f730	other	44	49,136	unread	
+0x450fcd0	other	104	48,49,136	unread	
+0x450fd30	other	4349	28,36,48,49,136	unread	
+0x45103b0	other	7	49,136	unread	
+0x4511a30	other	6	136	unread	
+0x4512ee0	other	7	49,136	unread	
+0x451d890	other	2	136	unread	
+0x451d980	other	2	136	unread	
+0x451d990	other	2	136	unread	
+0x4523ae0	other	712	48,49,136	ported	sdk lock internals (construction)
+0x4523b00	other	37731	28,36,48,49,136	ported	sdk lock internals (called by the mutex lock): no game state
+0x4523b20	other	37731	28,36,48,49,136	ported	sdk lock internals (called by the mutex unlock): no game state
+0x452a7f0	other	14	49,136	unread	
+0x452a800	other	14	49,136	unread	
+0x452a860	other	7	49,136	unread	
+0x1050b90	enemy states	0	-	ported	Fall update (bob_walk_exec, BOB_FALL_PORT)
+0x1085c10	enemy collision object, Bob-omb	0	-	ported	the fuse's timer length: 240 (bob.md 'CapBound and the fuse, settled')
+0x135fdc0	item base	0	-	ported	coin vtable +0x1e0, the carrier's throw: +0x11e0 = -0.34 (dir 1/3) or 0.34, +0x658 0x40000/0x80000, +0xc38 4, +0x320 0, +0x680 0, the state change to SideBound (chamber.h ch_item_side_throw + item_coin_throw_keep); +0x520 bit 28 branch not met
+0x135fed0	item base	0	-	partial	coin vtable +0x1e8, can it be thrown: main+0x128cae0 plus refusal in state 14 or with +0x658 bit 34 (chamber.h coin loop with hit_carrier_throw); the +0x32c / player branch not here
+0x135f170	item base	0	-	partial	coin create: life 300, +0x1200 4, +0x520 |= 0x80000000, param-dependent offsets (+0x54/+0x58 flag branches: which ones a blast-made coin takes not traced; its start place tile*16+8, tile*16 seen), then 0x1286ee0 and 0x1360c10/0x1360e50 (shapes/animation)
+0x1286ee0	enemy base	0	-	partial	enemy base create: 3 draws of the gameplay generator (+0x5f8, +0x5f4 and its sign: presentation) -- counted in chamber.h ch_coin_spawn; (acc13, read in the machine code) +0x26c = 0 for an item made by a block (kind byte 3 or 4 of *(+0x368): 0x12871cc..0x12871e4), the nearest player's side !(player x > x) for other creates (0x1288350..0x1288368); one draw of another generator at 0x12873bc (value unused there). A block item's later turn is not in here (chamber.md 'acc13, second part')
+0x13698e0	item base	0	-	ported	coin Fall enter (read in full 2026-11-15 mach2): speeds slot main+0x136a020 (+0x284/+0x11e0/+0x274 = 0, vy 0 after 12/16, 0.8 kind 9/3, else 2; target 4, limit -8, grav -0.14), count 3 from state 12 (0 from 15), box words, then one draw +0x26c = w>>31 (also after a carrier throw), +0x528 bit 20 cleared: item_coin_enter0 / ch_coin_spawn
+0x136b9a0	item base	0	-	ported	coin collider callback: acts only for a partner of second kind 10 (never here): nothing
+0x1360380	item base	0	-	partial	coin hit component (class 0x2932cd0 on 0x12079a0): collider +0x18b8 kind 13 mask 0x40900a flags 8, box (0,8)/(7,7) (dumps); meets only the carriers' side here
+0x128c9d0	enemy base	0	-	ported	enemy's spring let-go (+0x1d8): +0x524 &= ~0x180000, +0x658 &= ~0x1cf, nothing else (no vy); chamber.h ch_spring_throw, bob_ev_spring_release
+0x13b83f0	spring	0	-	ported	the spring's preExecute (vtable +0x40), read in the instructions (acc5): +0x258 > 0 and +0x658 bit 2 -> +0x258 = s + |s| * -0.5; +0xd2a = 0 (not kept); then main+0x128a2d0. item.h item_step_pre ITEM_SPRING_HALF_RIDE
+0x135a8f0	item base	0	-	ported	the P-switch's and carrier's preExecute (vtable +0x40): +0xd2a = 0 (not kept), then main+0x128a2d0; nothing else (acc5)
+0x135a960	item base	0	-	ported	(acc10) springs' / P-switches' / carriers' vtable +0x140 (hit from below): unless +0x524 bit 15, +0x524 bits 19, 20 and +0x658 bits 0..3, 6..8 cleared and vy = 3; else +0x658 bit 24 cleared. item.h item_step_pre (t2bc 8)
+0x1290160	enemy base	0	-	ported	(acc11) the enemy's in-wall test at creation (vtable +0x2f0 = main+0x128d3d0 for the coin, read in the machine code): size main+0x128f9f0 (1 x 1), one segment per row from x - 6 to x + 6 at max(y + 8, y + |dx tan| + 0.1), sides 0xD, through main+0x107a850 with the four side mask words marked (bit 23: main+0xe20970 then refuses class 0x200000 shapes); a hit counts unless a level top / bottom. chamber.h ch_coin_inwall
+0x128d3d0	enemy base	0	-	ported	(acc11) EnemyUber vtable +0x2f0 for the coin: version level >= 3 -> size main+0x128f9f0, rows >= 4 and spawn kind 0x10000 -> main+0x128fd10, else main+0x1290160(actor, 1, 0.0). chamber.h ch_coin_inwall
+0x13dbc40	carrier	0	-	ported	(acc12) the carrier's hit callback: the launch side = the carrier's stored push for the other's kind (+0xd4 + 8 * kind) >= 0, or in state 8 the carrier's +0x274 <= 0 (state 8 never here); kinds 3/20/21 knock when the carrier's speed >= 3 (never here); feet-side branch (sides 0, 2) not reached by the chamber's partners. hit.h hit_carrier_throw (the push's sign follows the pair order, main+0xe28e20: CH_THROW_PAIR)
+0xe28e20	course collision query	0	-	ported	box/box overlap and push (hit.md): A's push = (sum - |d|) * 0.5 with the sign of A's centre minus B's (0 counts as +), B gets the negation; A is the later collider in the hit phase's lists (main+0xe443c0): hit.h hit_overlap; (acc12) for a carrier, hit_carrier_throw's carrier_first (acc17) its first two tests are inclusive (l. 49-77): hit.h hit_overlap HIT_EDGE_INCL.

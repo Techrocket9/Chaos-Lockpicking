@@ -1,0 +1,22 @@
+# 2026-11-12 05:10  checks repeated after the kill-rule correction (pre-pick with the pick due on the event update is
+# not killable; locksim.c of commit 4936eaa, gpu/lockmodel.h kill_cell_rule, gpu/lockcompact.h c_kills)
+# 1. ref_final on the Mac (cc -O2 -ffp-contract=off, gpu/locksim.c = the repo's locksim.c), 200,000 schedules, seed 7
+200000 schedules from index 0, seed 7; FNV-1a of all records 78bca066de8e3a2d
+  kills (strict): 0:92198 1:73654 2:26974 3:6102 4:958 5:102 6:9 7:2 8:1
+  kills (extended): 0:68995 1:76671 2:38952 3:12247 4:2630 5:446 6:53 7:5 8:1
+# 2. validate4.exe on the PC (src4, RTX 3080 Ti) against that reference file
+200000 schedules from index 0, seed 7; FNV-1a of all GPU records 78bca066de8e3a2d
+  by kind: duck half 50000, duck random share 50000, swim-timed 50000, arbitrary 50000; 101.4 bounce draws per schedule
+  kills (strict): 0:92198 1:73654 2:26974 3:6102 4:958 5:102 6:9 7:2 8:1
+  kills (extended): 0:68995 1:76671 2:38952 3:12247 4:2630 5:446 6:53 7:5 8:1
+  records differing from the locksim.c reference: 0 (of them with a different kill count: 0)
+  records differing from the host run of the same port: 0
+RESULT: IDENTICAL
+# 3. lockgpu4.exe selftest 20000 (compact 92-byte state against the full model at each of the 160 bounces)
+selftest variant 0 (kill rule strict, 11 cells): 20000 patterns x 160 stages on the GPU: state mismatches 0, key mismatches 0, score mismatches 0, kill-count mismatches 0; host sample of 2000: 0 mismatches
+  strict kills of these patterns: 0:9391 1:7371 2:2544 3:602 4:78 5:12 6:2
+selftest variant 1 (kill rule extended, 11 cells): 20000 patterns x 160 stages on the GPU: state mismatches 0, key mismatches 0, score mismatches 0, kill-count mismatches 0; host sample of 2000: 0 mismatches
+  strict kills of these patterns: 0:9391 1:7371 2:2544 3:602 4:78 5:12 6:2
+selftest variant 2 (kill rule extended, 16 cells): 20000 patterns x 160 stages on the GPU: state mismatches 0, key mismatches 0, score mismatches 0, kill-count mismatches 0; host sample of 2000: 0 mismatches
+  strict kills of these patterns: 0:5597 1:7540 2:4442 3:1904 4:431 5:74 6:12
+RESULT: IDENTICAL

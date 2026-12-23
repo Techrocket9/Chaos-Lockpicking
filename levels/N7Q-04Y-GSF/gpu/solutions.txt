@@ -1,0 +1,164 @@
+Duck-or-not inputs for N7Q-04Y-GSF found by the GPU search (gpu/lockgpu.cu)
+============================================================================
+
+Status on 2026-11-12: CANDIDATE 2 OPENS THE LOCK IN THE GAME. Reported by the main session (run hand2, real
+route, in smm2recomp; not run on a console): the counter reads 15/15, Mario takes the door and reaches the castle.
+It is a duck-or-not input: 160 plain note-block bounces, 89 of them ducked, no timed presses.
+Candidate 1 gave 14/15 in the game (run hand1): Magikoopa 6 survived, which led to the kill-rule correction.
+
+Candidate 2: CONFIRMED IN THE GAME (run hand2), 15/15
+-----------------------------------------------------
+Game result as reported by the main session: all 71 bounce draws fell on the planned updates, the lean model
+matched all 8,273 of the lock's draws, the fifteen predicted died and m4 at (59,1) survived. All four wider-zone
+kills happened, including the two positions not seen before (m2 at 16.8 px in dotted cell (59,4), m13 at 12.1 px
+beside the bob-omb in (53,2)), and m3, visible only since 10091, died too. The main session keeps the input under
+solutions/N7Q-04Y-GSF/. The text from here to "Candidate 1" was written before the game run.
+
+Found 2026-11-12 on the PC, run q_ab_e35 (results/q_ab_e35.txt), part 8 of 256, during a test of the
+timing window:
+  lockgpu4.exe run n=40000000 rho=0.0102 prune=9500 auth=20 smin=-3.4 nzpen=1.5 w16=1 nw=32 killext=1
+      chunk=262144 stopsol=1 seed=1 tgt=8091 split=120 parts=256 from=8 to=16 slack=2 maxbad=6 report=13
+      maxsol=600 tpmid=9965 tphalf=30
+lockgpu4 has the corrected kill rule (pre-pick with the pick due at or before 10105 is not killable).
+
+Bounce-draw updates (71; warp-approach numbering, arrival at 468):
+563 623 683 743 803 863 983 1043 1283 1463 1523 1583 1643 1763 1823 2123 2183 2423 2723 2783 2843 2903 2963 3023 3083 3143 3443 3503 3563 3623 3683 3803 4163 4223 4403 4583 4643 4703 4823 5003 5063 5303 5483 5723 5783 5903 6023 6083 6143 6383 6503 6683 6743 7043 7103 7283 7343 7403 7703 8003 8183 8363 8483 8543 8723 9023 9263 9383 9443 9503 9983
+
+Ducks, one character per bounce, bounce 0 first, 1 = duck (hold DOWN), 0 = plain bounce; 160 bounces, 89 ducks:
+0000001001110110000100111100111011110000000011110000010111110011011000101100111011011100101000111010110011110011000111101111011011010011011110111010001111111011
+
+Last bounces: 156 must be a duck, 157 plain (the draw at 9983), 158 a duck (plain there gives 14 kills), 159 is
+free (the GPU also reported the twin with a draw at 10103, and every check gives 15 for it).
+
+Checks made (all on the CPU, none in the game)
+- GPU host re-simulation with the full model: strict 11, extended 15; kills with a pick due on 10106: 0.
+- `.venv/bin/python -I locksim.py --skips <the 71 updates>`: "15 of 16 die (15 needed); 11 of them in a bob-omb's
+  own cell".
+- `extracted/locksim state <ducks>`: the same positions and phases, 8278 draws used.
+- gpu/analyze.cpp `analyze draws`: 15 of 16 final picks hit, first final pick at stream index 8081; the only
+  survivor is m4 (final pick at 9934, k = 0, cell (59,1), a miss).
+
+Positions at update 10105 (locksim.py --skips):
+ 0 x=  955.01 y=128.00 tile=(59.69,8.00) post-shot   next=10132 visible since 10030  DIES (own cell)
+ 1 x=  932.68 y= 64.00 tile=(58.29,4.00) post-shot   next=10133 visible since 10048  DIES (own cell)
+ 2 x=  952.80 y= 64.00 tile=(59.55,4.00) pre-pick    next=10124 visible since 9955  DIES (wider zone)
+ 3 x=  934.16 y= 64.00 tile=(58.39,4.00) shot        next=10148 visible since 10091  DIES (own cell)
+ 4 x=  954.23 y= 16.00 tile=(59.64,1.00) post-shot   next=10137 visible since 10021  
+ 5 x=  950.85 y= 64.00 tile=(59.43,4.00) shot        next=10124 visible since 10055  DIES (wider zone)
+ 6 x=  950.42 y=128.00 tile=(59.40,8.00) shot        next=10138 visible since 10060  DIES (own cell)
+ 7 x=  938.39 y= 64.00 tile=(58.65,4.00) pre-pick    next=10132 visible since 9993  DIES (own cell)
+ 8 x=  955.01 y=159.95 tile=(59.69,10.00) post-shot   next=10111 visible since 10021  DIES (own cell)
+ 9 x=  939.63 y=128.00 tile=(58.73,8.00) shot        next=10107 visible since 10049  DIES (wider zone)
+10 x= 1031.33 y=159.95 tile=(64.46,10.00) post-shot   next=10108 visible since 10024  DIES (own cell)
+11 x=  953.86 y=128.00 tile=(59.62,8.00) pre-pick    next=10135 visible since 10001  DIES (own cell)
+12 x=  949.88 y=159.95 tile=(59.37,10.00) post-shot   next=10121 visible since 10022  DIES (own cell)
+13 x=  868.10 y= 31.95 tile=(54.26,2.00) shot        next=10147 visible since 10083  DIES (wider zone)
+14 x=  935.69 y= 64.00 tile=(58.48,4.00) shot        next=10106 visible since 10046  DIES (own cell)
+15 x=  955.39 y=159.95 tile=(59.71,10.00) shot        next=10113 visible since 10062  DIES (own cell)
+15 of 16 die (15 needed); 11 of them in a bob-omb's own cell
+
+What the game has to confirm. There is no spare: m4 lives, so all four wider-zone kills must happen.
+- m2, x=952.80, row 4, dotted cell (59,4): 16.8 px from the centre of the bob-omb in (58,4). The logged deaths in
+  that cell were at 13.2, 13.3, 14.9 (twice) and 15.6 px. This is the weakest kill.
+- m13, x=868.10, row 2 (under water), cell (54,2): 12.1 px right of the bob-omb in (53,2). No wider-zone death
+  has been logged beside that bob-omb; elsewhere 12.1 to 13.3 px died. It came from a k = 4 pick and has been
+  visible only since 10083.
+- m5, x=950.85, row 4, cell (59,4), 14.9 px: the position that died in runs hand1 (m13) and b10106 (m4).
+- m9, x=939.63, row 8, 12.4 px left of the bob-omb in (59,8): the position that died in hand1 (m5) and b10106 (m10).
+Also m3 (own cell (58,4), phase shot) has been visible only since 10091; the latest visible-since of a logged
+death known here is 10081.
+
+
+Candidate 1: 14 IN THE GAME, NOT A SOLUTION
+-------------------------------------------
+Found 2026-11-12 on the PC (RTX 3080 Ti), run q_m1_bad6_a (results/q_m1_bad6_a.txt), part 195 of 256:
+  lockgpu3.exe run n=40000000 rho=0.0102 prune=9500 auth=20 smin=-3.4 nzpen=1.5 w16=1 nw=32 killext=1
+      chunk=262144 stopsol=1 seed=1 tgt=8091 split=120 parts=256 from=24 slack=1 maxbad=6 report=14 maxsol=40
+The model at that time (lockgpu3, and locksim.py / locksim.c before commit 4936eaa) said 15 of 16.
+
+Why it failed
+In the game the dead were 0 1 3 4 5 7 8 9 10 11 12 13 14 15. All three wider-zone kills happened (m3, m5 and
+m13, the last one a third logged death in dotted cell (59,4), at 14.9 px). m2 lived as predicted. m6 lived
+although it stood in bob-omb cell (59,10) beside four that died: its phase was pre-pick with the pick (the start
+of its vanish) due on update 10105, the event update itself. The model stops before 10105 and counted it as still
+attacking. The rule now is: a Magikoopa in pre-pick whose pick is due at or before 10105 is not killable. A pick
+due at 10107 died (m12 here); a pick due at 10106 died too (game run b10106, results/boundary_10106_test.txt).
+With the corrected rule the input scores 14: `locksim.py --skips` (14 of 16 die), gpu/analyze.cpp (extended 14,
+strict 11, survivors m2 and m6) and the gpu/ copy of locksim.c (11 in a bob-omb's own cell). lockgpu4, the
+corrected search program, passes its self-test and the full-model check against the corrected locksim.c.
+
+Everything below this line is the record as written at 05:00, before the game run, under the old rule.
+
+Bounce-draw updates (70; warp-approach numbering, arrival at 468; every one is 563 + 60k):
+563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2123 2243 2483 2663 2843 2903 2963 3143 3203 3263 3323 3383 3503 3563 3623 3683 3743 3923 4223 4283 4463 4823 4883 5003 5063 5243 5423 5483 5543 5723 5783 5843 5903 5963 6023 6383 6563 6683 6863 7223 7643 7943 8063 8423 8543 8603 8663 8723 8783 9503 9743 9803 9863 9923 9983
+
+Ducks, one character per bounce, bounce 0 first, 1 = duck (hold DOWN), 0 = plain bounce; 160 bounces, 90 ducks:
+0001000111110101001000110001011101101100011000001000001101111001101111100100110110001100000011111011010110111110111111011110101111101000001111111111101110000011
+
+The last bounce (159, update 10103) is free: the GPU reported the same input with a draw there as a second
+solution and every check below gives 15 for it too. Bounce 158 (10043) is free as well (pattern 1101 below is
+the same as 1100). Bounces 156 and 157 must both be plain: any other choice there gives 14 or fewer.
+
+Checks made (all on the CPU, none in the game)
+- GPU host re-simulation with the full model: strict 12, extended 15.
+- `.venv/bin/python -I locksim.py --skips <the 70 updates>`: "15 of 16 die (15 needed); 12 of them in a
+  bob-omb's own cell". The same with 10103 added.
+- `extracted/locksim state <ducks>`: the same 16 positions and phases, 12 marked KILL-CELL (that program prints the
+  strict rule), 8291 draws used.
+- gpu/analyze.cpp `analyze draws`: 15 of 16 final picks hit, first final pick at stream index 8087.
+
+Positions at update 10105 (locksim.py --skips):
+ 0 x=  949.88 y=159.95 tile=(59.37,10.00) pre-pick    next=10122 visible since 9985  DIES (own cell)
+ 1 x=  955.39 y=159.95 tile=(59.71,10.00) post-shot   next=10127 visible since 10029  DIES (own cell)
+ 2 x=  936.04 y= 80.00 tile=(58.50,5.00) pre-pick    next=10139 visible since 9995
+ 3 x=  923.93 y= 64.00 tile=(57.75,4.00) pre-pick    next=10111 visible since 9950  DIES (wider zone)
+ 4 x=  935.12 y= 64.00 tile=(58.45,4.00) post-shot   next=10115 visible since 10031  DIES (own cell)
+ 5 x=  939.63 y=128.00 tile=(58.73,8.00) post-shot   next=10126 visible since 10018  DIES (wider zone)
+ 6 x=  952.49 y=159.95 tile=(59.53,10.00) pre-pick    next=10105 visible since 9970  DIES (own cell)
+ 7 x=  932.36 y= 64.00 tile=(58.27,4.00) pre-pick    next=10128 visible since 9983  DIES (own cell)
+ 8 x=  936.89 y= 64.00 tile=(58.56,4.00) post-shot   next=10130 visible since 10042  DIES (own cell)
+ 9 x=  955.01 y=159.95 tile=(59.69,10.00) pre-pick    next=10153 visible since 9994  DIES (own cell)
+10 x=  953.86 y=128.00 tile=(59.62,8.00) pre-pick    next=10122 visible since 9971  DIES (own cell)
+11 x=  932.68 y= 64.00 tile=(58.29,4.00) pre-pick    next=10152 visible since 10018  DIES (own cell)
+12 x=  936.95 y= 64.00 tile=(58.56,4.00) pre-pick    next=10107 visible since 9956  DIES (own cell)
+13 x=  950.85 y= 64.00 tile=(59.43,4.00) post-shot   next=10122 visible since 10019  DIES (wider zone)
+14 x=  953.05 y=159.95 tile=(59.57,10.00) pre-pick    next=10132 visible since 10001  DIES (own cell)
+15 x=  935.69 y= 64.00 tile=(58.48,4.00) post-shot   next=10130 visible since 10022  DIES (own cell)
+
+What the game had to confirm (it did: all three happened; the failure was m6, see the top)
+Magikoopa 2 lives (row 5, no bob-omb there), so there is no spare: all three wider-zone kills must happen.
+- m3, x=923.93, row 4, in the cell left of the bob-omb in (58,4): 12.1 px from its centre (x=936).
+  Logged deaths in a neighbouring cell were at 12.2, 12.9 and 13.3 px; 14.9 px and more lived.
+- m5, x=939.63, row 8, in the cell left of the bob-omb in (59,8): 12.4 px from its centre (x=952).
+- m13, x=950.85, row 4, in dotted cell (59,4) right of the bob-omb in (58,4): 14.9 px. The two logged deaths in
+  that cell were at 13.3 and 15.6 px. This is the weakest of the three.
+The model does not apply the game's nudge (a Magikoopa landing within 6 px of a tile edge next to something
+solid is moved to 6 px from that edge). m3 stands 4.1 px and m5 4.4 px from the edge of the bob-omb's cell; if
+the game nudges them there they would be 14 px from the bob-omb, between the logged deaths and the logged survivors.
+
+Final picks in time order (update, Magikoopa, counter k, stream index, target cell):
+   1   9859  m3  k=1  8087  (57,4)   hit, wider zone only
+   2   9866  m12 k=0  8094  (58,4)   hit
+   3   9883  m10 k=0  8103  (59,8)   hit
+   4   9886  m6  k=0  8109  (59,10)  hit
+   5   9896  m7  k=0  8117  (58,4)   hit
+   6   9898  m0  k=0  8124  (59,10)  hit
+   7   9906  m9  k=0  8128  (59,10)  hit
+   8   9914  m2  k=0  8134  (58,5)   miss
+   9   9917  m14 k=0  8139  (59,10)  hit
+  10   9925  m5  k=0  8148  (58,8)   hit, wider zone only
+  11   9933  m15 k=0  8153  (58,4)   hit
+  12   9936  m13 k=0  8158  (59,4)   hit, wider zone only
+  13   9937  m11 k=0  8162  (58,4)   hit
+  14   9940  m4  k=0  8166  (58,4)   hit
+  15   9941  m1  k=0  8174  (59,10)  hit
+  16   9956  m8  k=0  8189  (58,4)   hit
+
+Bounces 156..159 set to every pattern (1 = plain bounce that draws), kills under the extended rule:
+  1100 (this input) 15    1101 15    1000 14    1001 14    1010 13    1110 13    1011 13    1111 13
+  0010  7    0011  7    0000  6    0001  6    0110  6    0111  6    0100  5    0101  5
+
+Playing it
+The updates above are for approach_warp.pad (arrival 468, first contact 556, draws 7 updates after contact).
+On the real route (approach_real.pad, arrival 927) everything is 459 updates later. A duck needs DOWN held on at
+least one of the 7 updates from contact to contact+6; a plain bounce needs DOWN released for those 7.

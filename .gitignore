@@ -1,0 +1,27 @@
+*.xci
+*.nsp
+*.nsz
+*.xcz
+*.keys
+*.nca
+*.nso
+__pycache__/
+.DS_Store
+keys.txt
+extracted/
+.venv/
+reference/
+switch_tools/
+console_dump/
+# videos (recordings, and videos of real play in levels/<ID>/media/)
+*.mp4
+levels/*/media/
+private/**/*-archive.html
+# copied from the game image; to be replaced by the computed table (sim/claw_tables.h, same values)
+levels/3V8-C74-BMF/sim/bob_sintab.h
+
+# Swift build output
+.build/
+.swiftpm/
+# the levels are their makers' work: fetched when needed, never kept here
+levels/*/course*/

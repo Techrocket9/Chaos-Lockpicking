@@ -1,0 +1,39 @@
+A 14-kill input that tests the unverified kill boundary (pick due on update 10106)
+===================================================================================
+
+RESULT (game run b10106, real route, 2026-11-12): 14/15 as predicted. Magikoopa 8 DIED, so a pick due on 10106 is
+killable and the rule stays "pre-pick with the pick due at or before 10105 survives". Survivors m7 and m15; all four
+wider-zone kills happened; 72 of 72 bounce draws on the planned updates. The text below was written before the run.
+
+Found 2026-11-12 by lockgpu4 (corrected kill rule), run q_m5_p0 (parts 0..7 of the first population). It is
+NOT a solution: the model says 14 of 16 die. It is listed because Magikoopa 8 stands in bob-omb cell (59,10) in
+pre-pick with its pick due on update 10106, the one case the game has not shown either way (due 10105 lived,
+due 10107 died). Running it in the game with Magikoopas logged settles the rule: m8 dead means 10106 is
+killable (the models are right as they are); m8 alive means the rule must become next <= EVENT + 1.
+Model's survivors: m7 (cell (57,4), 17.2 px from the bob-omb in (58,4)) and m15 (row 7, column 60).
+It also has four wider-zone kills (m4, m5, m10, m12), so a count below 14 with m8 dead would point at those.
+
+Ducks, bounce 0 first, 1 = duck (the argument of make_duck_pad.py and of `locksim state`):
+0001000111110101001000110011000010011000110111001111011111100010110011011111010011011100010101100101111010000101111111000101100111010010001010001110110110111111
+
+Bounce-draw updates (warp numbering):
+563 623 683 803 863 923 1283 1403 1523 1583 1703 1763 1823 2003 2063 2243 2303 2363 2423 2543 2603 2783 2843 2903 3083 3323 3383 3683 4103 4163 4223 4343 4523 4583 4763 5123 5243 5303 5483 5723 5783 5843 5963 6083 6263 6323 6443 6743 6863 6923 6983 7043 7163 7643 7703 7763 7883 8063 8123 8363 8483 8543 8663 8723 8783 8903 9023 9083 9143 9383 9563 9743
+
+`.venv/bin/python -I locksim.py --skips <updates>` (corrected rule):
+ 0 x=  953.86 y=128.00 tile=(59.62,8.00) pre-pick    next=10120 visible since 9967  DIES (own cell)
+ 1 x=  952.49 y=159.95 tile=(59.53,10.00) pre-pick    next=10111 visible since 9976  DIES (own cell)
+ 2 x=  954.51 y=128.00 tile=(59.66,8.00) pre-pick    next=10117 visible since 9980  DIES (own cell)
+ 3 x=  932.68 y= 64.00 tile=(58.29,4.00) pre-pick    next=10133 visible since 10020  DIES (own cell)
+ 4 x=  950.85 y= 64.00 tile=(59.43,4.00) post-shot   next=10123 visible since 10015  DIES (wider zone)
+ 5 x=  948.35 y= 64.00 tile=(59.27,4.00) shot        next=10133 visible since 10081  DIES (wider zone)
+ 6 x=  932.36 y= 64.00 tile=(58.27,4.00) pre-pick    next=10112 visible since 9982  DIES (own cell)
+ 7 x=  918.82 y= 64.00 tile=(57.43,4.00) shot        next=10148 visible since 10069  
+ 8 x=  952.83 y=159.95 tile=(59.55,10.00) pre-pick    next=10106 visible since 9978  DIES (own cell)
+ 9 x=  935.12 y= 64.00 tile=(58.45,4.00) shot        next=10107 visible since 10029  DIES (own cell)
+10 x=  939.63 y=128.00 tile=(58.73,8.00) pre-pick    next=10156 visible since 10015  DIES (wider zone)
+11 x=  953.05 y=159.95 tile=(59.57,10.00) pre-pick    next=10137 visible since 9987  DIES (own cell)
+12 x=  949.18 y= 64.00 tile=(59.32,4.00) shot        next=10140 visible since 10062  DIES (wider zone)
+13 x=  951.01 y=128.00 tile=(59.44,8.00) shot        next=10130 visible since 10065  DIES (own cell)
+14 x=  948.02 y=159.95 tile=(59.25,10.00) post-shot   next=10113 visible since 10032  DIES (own cell)
+15 x=  966.79 y=112.00 tile=(60.42,7.00) pre-pick    next=10128 visible since 9987  
+14 of 16 die (15 needed); 10 of them in a bob-omb's own cell

@@ -1,0 +1,141 @@
+# contact = Mario touches the note block; times are updates (1/60 s) after he arrives in the lock
+# no. contact  at-contact        then
+   1      88  duck (hold DOWN)  tap swim (A) 23 updates after contact; next contact 59 later
+   2     147  duck (hold DOWN)  nothing; next contact 60 later
+   3     207  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+   4     264  bounce normally   tap swim (A) 52 updates after contact; next contact 86 later
+   5     350  bounce normally   nothing; next contact 60 later
+   6     410  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+   7     467  bounce normally   tap swim (A) 37 updates after contact; next contact 75 later
+   8     542  bounce normally   tap swim (A) 30 updates after contact; next contact 65 later
+   9     607  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+  10     665  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+  11     722  bounce normally   tap swim (A) 30 updates after contact; next contact 65 later
+  12     787  bounce normally   tap swim (A) 35 updates after contact; next contact 71 later
+  13     858  bounce normally   nothing; next contact 60 later
+  14     918  bounce normally   tap swim (A) 35 updates after contact; next contact 71 later
+  15     989  bounce normally   tap swim (A) 27 updates after contact; next contact 62 later
+  16    1051  bounce normally   tap swim (A) 23 updates after contact; next contact 59 later
+  17    1110  duck (hold DOWN)  tap swim (A) 15 updates after contact; next contact 57 later
+  18    1167  bounce normally   tap swim (A) 27 updates after contact; next contact 62 later
+  19    1229  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  20    1319  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+  21    1377  duck (hold DOWN)  tap swim (A) 15 updates after contact; next contact 57 later
+  22    1434  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  23    1524  bounce normally   tap swim (A) 53 updates after contact; next contact 84 later
+  24    1608  bounce normally   tap swim (A) 26 updates after contact; next contact 61 later
+  25    1669  bounce normally   tap swim (A) 32 updates after contact; next contact 67 later
+  26    1736  bounce normally   tap swim (A) 32 updates after contact; next contact 67 later
+  27    1803  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+  28    1860  bounce normally   tap swim (A) 37 updates after contact; next contact 75 later
+  29    1935  bounce normally   tap swim (A) 32 updates after contact; next contact 67 later
+  30    2002  bounce normally   tap swim (A) 26 updates after contact; next contact 61 later
+  31    2063  bounce normally   tap swim (A) 51 updates after contact; next contact 87 later
+  32    2150  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  33    2240  bounce normally   tap swim (A) 36 updates after contact; next contact 73 later
+  34    2313  bounce normally   tap swim (A) 43 updates after contact; next contact 89 later
+  35    2402  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  36    2492  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+  37    2549  bounce normally   tap swim (A) 40 updates after contact; next contact 81 later
+  38    2630  bounce normally   tap swim (A) 58 updates after contact; next contact 76 later
+  39    2706  bounce normally   tap swim (A) 29 updates after contact; next contact 64 later
+  40    2770  bounce normally   tap swim (A) 26 updates after contact; next contact 61 later
+  41    2831  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  42    2921  bounce normally   tap swim (A) 36 updates after contact; next contact 73 later
+  43    2994  duck (hold DOWN)  nothing; next contact 60 later
+  44    3054  bounce normally   tap swim (A) 31 updates after contact; next contact 66 later
+  45    3120  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+  46    3177  bounce normally   tap swim (A) 40 updates after contact; next contact 81 later
+  47    3258  bounce normally   tap swim (A) 33 updates after contact; next contact 69 later
+  48    3327  bounce normally   tap swim (A) 23 updates after contact; next contact 59 later
+  49    3386  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  50    3476  bounce normally   tap swim (A) 34 updates after contact; next contact 70 later
+  51    3546  bounce normally   tap swim (A) 51 updates after contact; next contact 87 later
+  52    3633  bounce normally   nothing; next contact 60 later
+  53    3693  bounce normally   tap swim (A) 58 updates after contact; next contact 76 later
+  54    3769  bounce normally   tap swim (A) 29 updates after contact; next contact 64 later
+  55    3833  bounce normally   tap swim (A) 32 updates after contact; next contact 67 later
+  56    3900  bounce normally   tap swim (A) 29 updates after contact; next contact 64 later
+  57    3964  bounce normally   tap swim (A) 34 updates after contact; next contact 70 later
+  58    4034  bounce normally   tap swim (A) 26 updates after contact; next contact 61 later
+  59    4095  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+  60    4153  bounce normally   tap swim (A) 31 updates after contact; next contact 66 later
+  61    4219  bounce normally   nothing; next contact 60 later
+  62    4279  bounce normally   tap swim (A) 56 updates after contact; next contact 80 later
+  63    4359  bounce normally   tap swim (A) 57 updates after contact; next contact 78 later
+  64    4437  bounce normally   tap swim (A) 33 updates after contact; next contact 69 later
+  65    4506  bounce normally   tap swim (A) 30 updates after contact; next contact 65 later
+  66    4571  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  67    4661  duck (hold DOWN)  tap swim (A) 35 updates after contact; next contact 71 later
+  68    4732  bounce normally   tap swim (A) 38 updates after contact; next contact 77 later
+  69    4809  bounce normally   nothing; next contact 60 later
+  70    4869  bounce normally   tap swim (A) 26 updates after contact; next contact 61 later
+  71    4930  bounce normally   tap swim (A) 32 updates after contact; next contact 67 later
+  72    4997  bounce normally   tap swim (A) 29 updates after contact; next contact 64 later
+  73    5061  duck (hold DOWN)  nothing; next contact 60 later
+  74    5121  duck (hold DOWN)  nothing; next contact 60 later
+  75    5181  duck (hold DOWN)  nothing; next contact 60 later
+  76    5241  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+  77    5298  bounce normally   tap swim (A) 55 updates after contact; next contact 82 later
+  78    5380  bounce normally   tap swim (A) 31 updates after contact; next contact 66 later
+  79    5446  duck (hold DOWN)  nothing; next contact 60 later
+  80    5506  bounce normally   tap swim (A) 27 updates after contact; next contact 62 later
+  81    5568  bounce normally   tap swim (A) 35 updates after contact; next contact 71 later
+  82    5639  bounce normally   tap swim (A) 55 updates after contact; next contact 82 later
+  83    5721  bounce normally   tap swim (A) 30 updates after contact; next contact 65 later
+  84    5786  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+  85    5844  duck (hold DOWN)  nothing; next contact 60 later
+  86    5904  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  87    5994  bounce normally   tap swim (A) 43 updates after contact; next contact 89 later
+  88    6083  duck (hold DOWN)  tap swim (A) 33 updates after contact; next contact 69 later
+  89    6152  bounce normally   tap swim (A) 27 updates after contact; next contact 62 later
+  90    6214  bounce normally   tap swim (A) 51 updates after contact; next contact 87 later
+  91    6301  duck (hold DOWN)  tap swim (A) 41 updates after contact; next contact 85 later
+  92    6386  duck (hold DOWN)  nothing; next contact 60 later
+  93    6446  bounce normally   tap swim (A) 43 updates after contact; next contact 89 later
+  94    6535  duck (hold DOWN)  tap swim (A) 40 updates after contact; next contact 81 later
+  95    6616  bounce normally   nothing; next contact 60 later
+  96    6676  bounce normally   tap swim (A) 38 updates after contact; next contact 77 later
+  97    6753  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+  98    6843  duck (hold DOWN)  tap swim (A) 36 updates after contact; next contact 73 later
+  99    6916  bounce normally   tap swim (A) 55 updates after contact; next contact 82 later
+ 100    6998  duck (hold DOWN)  nothing; next contact 60 later
+ 101    7058  duck (hold DOWN)  nothing; next contact 60 later
+ 102    7118  bounce normally   tap swim (A) 53 updates after contact; next contact 84 later
+ 103    7202  duck (hold DOWN)  nothing; next contact 60 later
+ 104    7262  duck (hold DOWN)  nothing; next contact 60 later
+ 105    7322  bounce normally   tap swim (A) 15 updates after contact; next contact 57 later
+ 106    7379  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+ 107    7437  bounce normally   tap swim (A) 38 updates after contact; next contact 77 later
+ 108    7514  duck (hold DOWN)  nothing; next contact 60 later
+ 109    7574  duck (hold DOWN)  nothing; next contact 60 later
+ 110    7634  bounce normally   tap swim (A) 51 updates after contact; next contact 87 later
+ 111    7721  duck (hold DOWN)  tap swim (A) 41 updates after contact; next contact 85 later
+ 112    7806  bounce normally   tap swim (A) 36 updates after contact; next contact 73 later
+ 113    7879  duck (hold DOWN)  nothing; next contact 60 later
+ 114    7939  bounce normally   tap swim (A) 38 updates after contact; next contact 77 later
+ 115    8016  duck (hold DOWN)  nothing; next contact 60 later
+ 116    8076  bounce normally   tap swim (A) 35 updates after contact; next contact 71 later
+ 117    8147  bounce normally   tap swim (A) 37 updates after contact; next contact 75 later
+ 118    8222  duck (hold DOWN)  nothing; next contact 60 later
+ 119    8282  bounce normally   tap swim (A) 36 updates after contact; next contact 73 later
+ 120    8355  bounce normally   tap swim (A) 56 updates after contact; next contact 80 later
+ 121    8435  duck (hold DOWN)  nothing; next contact 60 later
+ 122    8495  duck (hold DOWN)  nothing; next contact 60 later
+ 123    8555  bounce normally   tap swim (A) 23 updates after contact; next contact 59 later
+ 124    8614  duck (hold DOWN)  tap swim (A) 15 updates after contact; next contact 57 later
+ 125    8671  bounce normally   tap swim (A) 31 updates after contact; next contact 66 later
+ 126    8737  duck (hold DOWN)  tap swim (A) 15 updates after contact; next contact 57 later
+ 127    8794  duck (hold DOWN)  nothing; next contact 60 later
+ 128    8854  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+ 129    8944  duck (hold DOWN)  tap swim (A) 37 updates after contact; next contact 75 later
+ 130    9019  bounce normally   tap swim (A) 20 updates after contact; next contact 58 later
+ 131    9077  bounce normally   tap swim (A) 23 updates after contact; next contact 59 later
+ 132    9136  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+ 133    9226  duck (hold DOWN)  tap swim (A) 26 updates after contact; next contact 61 later
+ 134    9287  bounce normally   tap swim (A) 23 updates after contact; next contact 59 later
+ 135    9346  duck (hold DOWN)  tap swim (A) 15 updates after contact; next contact 57 later
+ 136    9403  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+ 137    9493  bounce normally   tap swim (A) 46 updates after contact; next contact 90 later
+ 138    9583  bounce normally   nothing; next contact 60 later
+# the on/off event fires 9637 updates after arrival; then take the door (UP) and jump onto the goal pole
